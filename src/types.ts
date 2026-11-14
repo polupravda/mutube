@@ -62,6 +62,7 @@ export type Settings = {
 
 export type AppData = {
   version: 1
+  /** Display order, newest first: new collections are added at the top. */
   collections: Collection[]
   /** All known videos, keyed by ID. Shared by reference from collections. */
   videos: Record<string, Video>

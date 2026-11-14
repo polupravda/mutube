@@ -81,7 +81,7 @@ over `run-regex.html`. Both YouTube layouts are supported — the side-panel
 **Step 2 — add the videos to a collection:**
 
 ```bash
-# append into a collection (created if it doesn't exist)
+# append into a collection (created at the top of the list if it doesn't exist)
 node scripts/merge-ids-into-backup.mjs "Numberblocks"
 
 # add into a specific sub-list within a collection

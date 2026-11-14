@@ -44,7 +44,7 @@ const slug = (s) => s.toLowerCase().replace(/[^a-z0-9]+/g, '-').replace(/(^-|-$)
 let collection = data.collections.find((c) => c.name === collectionName)
 if (!collection) {
   collection = { id: crypto.randomUUID(), name: collectionName, videoIds: [] }
-  data.collections.push(collection)
+  data.collections.unshift(collection) // newest collections go on top
 }
 
 // Find or create the target sub-collection, if one was named.

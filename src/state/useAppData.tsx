@@ -102,12 +102,13 @@ function reducer(state: AppData, action: Action): AppData {
       return { ...state, videoOrder: move(state.videoOrder, from, to) }
     }
 
+    // New collections go on top (the list is newest-first).
     case 'createCollection':
       return {
         ...state,
         collections: [
-          ...state.collections,
           { id: crypto.randomUUID(), name: action.name, emoji: action.emoji, videoIds: [] },
+          ...state.collections,
         ],
       }
 

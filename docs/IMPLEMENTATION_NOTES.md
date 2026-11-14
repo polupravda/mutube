@@ -492,6 +492,20 @@ from `www.youtube.com/embed`.
 
 ---
 
+## 14. Collections are newest-first
+
+**Goal:** a newly added collection should always appear at the top.
+
+- **Decision:** `AppData.collections` is the display order, newest first, so the
+  kid Collections view, the parent manager and the scripts all agree. There's no
+  `createdAt` field: the array order already was creation order, so the library
+  was reversed once (2026-11-14) and new collections are now prepended — in the
+  `createCollection` reducer and in `scripts/merge-ids-into-backup.mjs`.
+- Manual ↑/↓ reordering in the parent area still works; only *new* collections
+  are placed at the top. Adding videos to an existing collection doesn't move it.
+
+---
+
 ## Conventions for this doc
 
 - One section per feature/decision; newest at the bottom.
