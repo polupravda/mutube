@@ -484,6 +484,12 @@ from `www.youtube.com/embed`.
   [`PlayerView`](../src/components/kid/PlayerView.tsx) shows its own black
   overlay (Watch again / Next / Pick another) over the stage, so YouTube's
   suggestion grid is never clickable. The overlay also covers VK's end screen.
+- **One iframe per player view (2026-11-14):** switching videos sends
+  `loadVideoById` rather than mounting a new iframe. With a fresh iframe per
+  video, the embed's fullscreen button only worked on the first video. Reusing
+  the iframe also keeps fullscreen on across Next/auto-advance. Because the embed
+  can still report the old `video_id` right after a switch, the whitelist check
+  also accepts IDs we've just switched away from, until the new one is reported.
 - **Domains seen:** nocookie, `*.googlevideo.com`, `i.ytimg.com`, `yt3.ggpht.com`,
   plus `www.google.com/js/th/…` (bot check), `jnn-pa.googleapis.com` (attestation),
   `www.gstatic.com` / `fonts.gstatic.com` (icons/font). With those last ones

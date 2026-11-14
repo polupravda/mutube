@@ -104,7 +104,7 @@ export function PlayerView({
               />
             ) : (
               <YouTubePlayer
-                key={`${video.id}-${replay}`}
+                key={`yt-${replay}`}
                 videoId={video.id}
                 sessionPause={sessionPause}
                 onWatchingChange={setWatching}
