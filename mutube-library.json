@@ -9592,6 +9592,249 @@
           ]
         }
       ]
+    },
+    {
+      "id": "f13124ef-835a-400a-8c93-1344769f21dc",
+      "name": "Hopscotch Songs",
+      "emoji": "🎵",
+      "videoIds": [
+        "bOKGWaXBR_c",
+        "ws3kWuMi0Y8",
+        "RvfVTPYw-kA",
+        "4srrN7uUAsU",
+        "m2XzeJQOY4g",
+        "IKXP3vGy0as",
+        "P9ptHAClC4Q",
+        "bXhtViWYlXs",
+        "byvf7jwdvOI",
+        "gBbFxl6Oy94",
+        "cn9PhiDJp-A",
+        "oK7vOXsPk8Q",
+        "Iq6Oy_lHneY",
+        "t7QdjmNTvZg",
+        "SYsflJxCbQg",
+        "9eu1bbOy5xw",
+        "PrGjAbFNB-M",
+        "Ra7Bax6rGoQ",
+        "c_r3dG53vjQ",
+        "PzqdDdxr9VI",
+        "X6BE4VcYngQ",
+        "ALmFA3P0urM",
+        "0iKObc8sCMg",
+        "Fkf74l9_gAA",
+        "5lHXd1cJcMQ",
+        "At0quRa90rs",
+        "1nJ5VbyD6tY",
+        "74JhwbsVXQ8",
+        "8nokRGhevCw",
+        "H0uqrB01zus",
+        "C14BUe6P-UQ",
+        "2rzFfWxsJgo",
+        "7EghtKul1ok",
+        "5fxXzwRhdwQ",
+        "dllKdAx8A4I",
+        "MbBomi5S7-8",
+        "BokH3_zaLiA",
+        "wnkAKRzC_1M",
+        "ppp4_bMmtJM",
+        "nMJ_ZILYsgo",
+        "TkA5EvrcdGA",
+        "JNBqm-3Ra8E",
+        "HXffojp_SbE",
+        "FRELCXOjo-M",
+        "UF3PrZ36mN8",
+        "ypZqKZhIaQQ",
+        "bxOomrnj5sA",
+        "2G-kkHbFiRU",
+        "J1pd_IoW96Q",
+        "kVwrNKUw7sg",
+        "f_VzZ3BUSRI",
+        "h9zD7BTEstA",
+        "E4_flsnd65Y",
+        "hyh_FvdoMh0",
+        "6LICOpOhXoc",
+        "mku7zTmUcUU",
+        "45LkeJKBBKQ",
+        "5ENFXGOUoMU",
+        "rPp47Qb9AAE",
+        "ifXjwC322Oc",
+        "TXwty8kn3Hs",
+        "C5iIFw-yYH0",
+        "uOcFly8VHfg",
+        "MZ68INN8C_8",
+        "X1spCJWBwis",
+        "EV7_tIdYuvY",
+        "aSFvJbSQdA4",
+        "HKL0SlrPcnU",
+        "T2KRWgXhTL4",
+        "1sqcXVLS1cw",
+        "f09CESMByLg",
+        "U6WEEFM1ZvY",
+        "AVGsBtyejPs",
+        "wuQqnbsbxhk",
+        "QJHRWyAqrpM",
+        "zNfgjx-_UcU",
+        "RrlHfdFBW1k",
+        "Pq4VC0Uul6w",
+        "_xziERF7ERk",
+        "LLZcFwwj0Vo",
+        "JVY4tj-JTBc"
+      ],
+      "subCollections": [
+        {
+          "id": "f13124ef-835a-400a-8c93-1344769f21dc:space",
+          "name": "Space",
+          "videoIds": [
+            "bOKGWaXBR_c",
+            "ws3kWuMi0Y8",
+            "RvfVTPYw-kA",
+            "4srrN7uUAsU"
+          ]
+        },
+        {
+          "id": "f13124ef-835a-400a-8c93-1344769f21dc:earth-science",
+          "name": "Earth Science",
+          "videoIds": [
+            "m2XzeJQOY4g",
+            "IKXP3vGy0as",
+            "P9ptHAClC4Q",
+            "bXhtViWYlXs",
+            "byvf7jwdvOI",
+            "gBbFxl6Oy94",
+            "cn9PhiDJp-A",
+            "oK7vOXsPk8Q",
+            "Iq6Oy_lHneY",
+            "t7QdjmNTvZg"
+          ]
+        },
+        {
+          "id": "f13124ef-835a-400a-8c93-1344769f21dc:science",
+          "name": "Science",
+          "videoIds": [
+            "SYsflJxCbQg",
+            "9eu1bbOy5xw",
+            "PrGjAbFNB-M",
+            "Ra7Bax6rGoQ",
+            "c_r3dG53vjQ"
+          ]
+        },
+        {
+          "id": "f13124ef-835a-400a-8c93-1344769f21dc:geography",
+          "name": "Geography",
+          "videoIds": [
+            "PzqdDdxr9VI",
+            "X6BE4VcYngQ",
+            "ALmFA3P0urM",
+            "0iKObc8sCMg",
+            "Fkf74l9_gAA"
+          ]
+        },
+        {
+          "id": "f13124ef-835a-400a-8c93-1344769f21dc:math",
+          "name": "Math",
+          "videoIds": [
+            "5lHXd1cJcMQ",
+            "At0quRa90rs",
+            "1nJ5VbyD6tY",
+            "74JhwbsVXQ8"
+          ]
+        },
+        {
+          "id": "f13124ef-835a-400a-8c93-1344769f21dc:skip-counting-times-tables",
+          "name": "Skip Counting & Times Tables",
+          "videoIds": [
+            "8nokRGhevCw",
+            "H0uqrB01zus",
+            "C14BUe6P-UQ",
+            "2rzFfWxsJgo",
+            "7EghtKul1ok",
+            "5fxXzwRhdwQ",
+            "dllKdAx8A4I",
+            "MbBomi5S7-8",
+            "BokH3_zaLiA",
+            "wnkAKRzC_1M",
+            "ppp4_bMmtJM"
+          ]
+        },
+        {
+          "id": "f13124ef-835a-400a-8c93-1344769f21dc:writing-numbers-0-9",
+          "name": "Writing Numbers 0–9",
+          "videoIds": [
+            "nMJ_ZILYsgo",
+            "TkA5EvrcdGA",
+            "JNBqm-3Ra8E",
+            "HXffojp_SbE",
+            "FRELCXOjo-M",
+            "UF3PrZ36mN8",
+            "ypZqKZhIaQQ",
+            "bxOomrnj5sA",
+            "2G-kkHbFiRU",
+            "J1pd_IoW96Q"
+          ]
+        },
+        {
+          "id": "f13124ef-835a-400a-8c93-1344769f21dc:reading-language",
+          "name": "Reading & Language",
+          "videoIds": [
+            "kVwrNKUw7sg",
+            "f_VzZ3BUSRI",
+            "h9zD7BTEstA",
+            "E4_flsnd65Y",
+            "hyh_FvdoMh0",
+            "6LICOpOhXoc"
+          ]
+        },
+        {
+          "id": "f13124ef-835a-400a-8c93-1344769f21dc:colors",
+          "name": "Colors",
+          "videoIds": [
+            "mku7zTmUcUU",
+            "45LkeJKBBKQ",
+            "5ENFXGOUoMU",
+            "rPp47Qb9AAE",
+            "ifXjwC322Oc",
+            "TXwty8kn3Hs",
+            "C5iIFw-yYH0",
+            "uOcFly8VHfg",
+            "MZ68INN8C_8",
+            "X1spCJWBwis"
+          ]
+        },
+        {
+          "id": "f13124ef-835a-400a-8c93-1344769f21dc:feelings-friendship",
+          "name": "Feelings & Friendship",
+          "videoIds": [
+            "EV7_tIdYuvY",
+            "aSFvJbSQdA4",
+            "HKL0SlrPcnU",
+            "T2KRWgXhTL4",
+            "1sqcXVLS1cw",
+            "f09CESMByLg",
+            "U6WEEFM1ZvY",
+            "AVGsBtyejPs"
+          ]
+        },
+        {
+          "id": "f13124ef-835a-400a-8c93-1344769f21dc:everyday-skills",
+          "name": "Everyday Skills",
+          "videoIds": [
+            "wuQqnbsbxhk",
+            "QJHRWyAqrpM",
+            "zNfgjx-_UcU",
+            "RrlHfdFBW1k",
+            "Pq4VC0Uul6w",
+            "_xziERF7ERk",
+            "LLZcFwwj0Vo"
+          ]
+        },
+        {
+          "id": "f13124ef-835a-400a-8c93-1344769f21dc:music",
+          "name": "Music",
+          "videoIds": [
+            "JVY4tj-JTBc"
+          ]
+        }
+      ]
     }
   ],
   "videos": {
@@ -52184,6 +52427,816 @@
       "embeddable": true,
       "addedAt": "2026-10-19T15:16:33.706Z",
       "alias": "AUTOMATED ARTILLERY EXPANSION | Factorio Master Class | Tutorial/Guide/How-to"
+    },
+    "bOKGWaXBR_c": {
+      "id": "bOKGWaXBR_c",
+      "title": "The Sun Song",
+      "channelTitle": "Hopscotch Songs",
+      "thumbnailUrl": "https://i.ytimg.com/vi/bOKGWaXBR_c/mqdefault.jpg",
+      "durationSeconds": 221,
+      "embeddable": true,
+      "addedAt": "2026-11-14T11:56:39.972392Z",
+      "alias": "The Sun Song"
+    },
+    "ws3kWuMi0Y8": {
+      "id": "ws3kWuMi0Y8",
+      "title": "The Dwarf Planet Song (feat. Jessica Pace Lyells, Loki Alohikea, Jan van der Beek, and Sophia Oaks)",
+      "channelTitle": "Hopscotch Songs",
+      "thumbnailUrl": "https://i.ytimg.com/vi/ws3kWuMi0Y8/mqdefault.jpg",
+      "durationSeconds": 221,
+      "embeddable": true,
+      "addedAt": "2026-11-14T11:56:39.972392Z",
+      "alias": "The Dwarf Planet Song (feat. Jessica Pace Lyells, Loki Alohikea, Jan van der Beek, and Sophia Oaks)"
+    },
+    "RvfVTPYw-kA": {
+      "id": "RvfVTPYw-kA",
+      "title": "The Planets of our Solar System Song [UPDATE] (featuring The Hoover Jam)",
+      "channelTitle": "Hopscotch Songs",
+      "thumbnailUrl": "https://i.ytimg.com/vi/RvfVTPYw-kA/mqdefault.jpg",
+      "durationSeconds": 305,
+      "embeddable": true,
+      "addedAt": "2026-11-14T11:56:39.972392Z",
+      "alias": "The Planets of our Solar System Song [UPDATE] (featuring The Hoover Jam)"
+    },
+    "4srrN7uUAsU": {
+      "id": "4srrN7uUAsU",
+      "title": "The Moon Song",
+      "channelTitle": "Hopscotch Songs",
+      "thumbnailUrl": "https://i.ytimg.com/vi/4srrN7uUAsU/mqdefault.jpg",
+      "durationSeconds": 270,
+      "embeddable": true,
+      "addedAt": "2026-11-14T11:56:39.972392Z",
+      "alias": "The Moon Song"
+    },
+    "m2XzeJQOY4g": {
+      "id": "m2XzeJQOY4g",
+      "title": "The Photosynthesis Song",
+      "channelTitle": "Hopscotch Songs",
+      "thumbnailUrl": "https://i.ytimg.com/vi/m2XzeJQOY4g/mqdefault.jpg",
+      "durationSeconds": 154,
+      "embeddable": true,
+      "addedAt": "2026-11-14T11:56:39.972392Z",
+      "alias": "The Photosynthesis Song"
+    },
+    "IKXP3vGy0as": {
+      "id": "IKXP3vGy0as",
+      "title": "The Rock Cycle Song",
+      "channelTitle": "Hopscotch Songs",
+      "thumbnailUrl": "https://i.ytimg.com/vi/IKXP3vGy0as/mqdefault.jpg",
+      "durationSeconds": 224,
+      "embeddable": true,
+      "addedAt": "2026-11-14T11:56:39.972392Z",
+      "alias": "The Rock Cycle Song"
+    },
+    "P9ptHAClC4Q": {
+      "id": "P9ptHAClC4Q",
+      "title": "Animal Classification: The Vertebrates Song",
+      "channelTitle": "Hopscotch Songs",
+      "thumbnailUrl": "https://i.ytimg.com/vi/P9ptHAClC4Q/mqdefault.jpg",
+      "durationSeconds": 224,
+      "embeddable": true,
+      "addedAt": "2026-11-14T11:56:39.972392Z",
+      "alias": "Animal Classification: The Vertebrates Song"
+    },
+    "bXhtViWYlXs": {
+      "id": "bXhtViWYlXs",
+      "title": "Animal Classification: The Invertebrates Song",
+      "channelTitle": "Hopscotch Songs",
+      "thumbnailUrl": "https://i.ytimg.com/vi/bXhtViWYlXs/mqdefault.jpg",
+      "durationSeconds": 291,
+      "embeddable": true,
+      "addedAt": "2026-11-14T11:56:39.972392Z",
+      "alias": "Animal Classification: The Invertebrates Song"
+    },
+    "byvf7jwdvOI": {
+      "id": "byvf7jwdvOI",
+      "title": "Habitats Song",
+      "channelTitle": "Hopscotch Songs",
+      "thumbnailUrl": "https://i.ytimg.com/vi/byvf7jwdvOI/mqdefault.jpg",
+      "durationSeconds": 211,
+      "embeddable": true,
+      "addedAt": "2026-11-14T11:56:39.972392Z",
+      "alias": "Habitats Song"
+    },
+    "gBbFxl6Oy94": {
+      "id": "gBbFxl6Oy94",
+      "title": "The Water Cycle Song",
+      "channelTitle": "Hopscotch Songs",
+      "thumbnailUrl": "https://i.ytimg.com/vi/gBbFxl6Oy94/mqdefault.jpg",
+      "durationSeconds": 159,
+      "embeddable": true,
+      "addedAt": "2026-11-14T11:56:39.972392Z",
+      "alias": "The Water Cycle Song"
+    },
+    "cn9PhiDJp-A": {
+      "id": "cn9PhiDJp-A",
+      "title": "Climate Change Song",
+      "channelTitle": "Hopscotch Songs",
+      "thumbnailUrl": "https://i.ytimg.com/vi/cn9PhiDJp-A/mqdefault.jpg",
+      "durationSeconds": 265,
+      "embeddable": true,
+      "addedAt": "2026-11-14T11:56:39.972392Z",
+      "alias": "Climate Change Song"
+    },
+    "oK7vOXsPk8Q": {
+      "id": "oK7vOXsPk8Q",
+      "title": "Why do we have seasons? | Educational Song for Kids",
+      "channelTitle": "Hopscotch Songs",
+      "thumbnailUrl": "https://i.ytimg.com/vi/oK7vOXsPk8Q/mqdefault.jpg",
+      "durationSeconds": 266,
+      "embeddable": true,
+      "addedAt": "2026-11-14T11:56:39.972392Z",
+      "alias": "Why do we have seasons? | Educational Song for Kids"
+    },
+    "Iq6Oy_lHneY": {
+      "id": "Iq6Oy_lHneY",
+      "title": "🌋 Volcanoes Song | Learn About Volcanoes | Hopscotch",
+      "channelTitle": "Hopscotch Songs",
+      "thumbnailUrl": "https://i.ytimg.com/vi/Iq6Oy_lHneY/mqdefault.jpg",
+      "durationSeconds": 283,
+      "embeddable": true,
+      "addedAt": "2026-11-14T11:56:39.972392Z",
+      "alias": "🌋 Volcanoes Song | Learn About Volcanoes | Hopscotch"
+    },
+    "t7QdjmNTvZg": {
+      "id": "t7QdjmNTvZg",
+      "title": "Happy Earth Day!",
+      "channelTitle": "Hopscotch Songs",
+      "thumbnailUrl": "https://i.ytimg.com/vi/t7QdjmNTvZg/mqdefault.jpg",
+      "durationSeconds": 60,
+      "embeddable": true,
+      "addedAt": "2026-11-14T11:56:39.972392Z",
+      "alias": "Happy Earth Day!"
+    },
+    "SYsflJxCbQg": {
+      "id": "SYsflJxCbQg",
+      "title": "Mass, Volume, Density Song",
+      "channelTitle": "Hopscotch Songs",
+      "thumbnailUrl": "https://i.ytimg.com/vi/SYsflJxCbQg/mqdefault.jpg",
+      "durationSeconds": 190,
+      "embeddable": true,
+      "addedAt": "2026-11-14T11:56:39.972392Z",
+      "alias": "Mass, Volume, Density Song"
+    },
+    "9eu1bbOy5xw": {
+      "id": "9eu1bbOy5xw",
+      "title": "Twelve Body Systems Song",
+      "channelTitle": "Hopscotch Songs",
+      "thumbnailUrl": "https://i.ytimg.com/vi/9eu1bbOy5xw/mqdefault.jpg",
+      "durationSeconds": 246,
+      "embeddable": true,
+      "addedAt": "2026-11-14T11:56:39.972392Z",
+      "alias": "Twelve Body Systems Song"
+    },
+    "PrGjAbFNB-M": {
+      "id": "PrGjAbFNB-M",
+      "title": "There Are MORE Than 5 Senses?! 👀 | Senses Song for Kids |",
+      "channelTitle": "Hopscotch Songs",
+      "thumbnailUrl": "https://i.ytimg.com/vi/PrGjAbFNB-M/mqdefault.jpg",
+      "durationSeconds": 243,
+      "embeddable": true,
+      "addedAt": "2026-11-14T11:56:39.972392Z",
+      "alias": "There Are MORE Than 5 Senses?! 👀 | Senses Song for Kids |"
+    },
+    "Ra7Bax6rGoQ": {
+      "id": "Ra7Bax6rGoQ",
+      "title": "The Engineer Song",
+      "channelTitle": "Hopscotch Songs",
+      "thumbnailUrl": "https://i.ytimg.com/vi/Ra7Bax6rGoQ/mqdefault.jpg",
+      "durationSeconds": 231,
+      "embeddable": true,
+      "addedAt": "2026-11-14T11:56:39.972392Z",
+      "alias": "The Engineer Song"
+    },
+    "c_r3dG53vjQ": {
+      "id": "c_r3dG53vjQ",
+      "title": "The Robot Song",
+      "channelTitle": "Hopscotch Songs",
+      "thumbnailUrl": "https://i.ytimg.com/vi/c_r3dG53vjQ/mqdefault.jpg",
+      "durationSeconds": 246,
+      "embeddable": true,
+      "addedAt": "2026-11-14T11:56:39.972392Z",
+      "alias": "The Robot Song"
+    },
+    "PzqdDdxr9VI": {
+      "id": "PzqdDdxr9VI",
+      "title": "Seven Continents Geography Song",
+      "channelTitle": "Hopscotch Songs",
+      "thumbnailUrl": "https://i.ytimg.com/vi/PzqdDdxr9VI/mqdefault.jpg",
+      "durationSeconds": 143,
+      "embeddable": true,
+      "addedAt": "2026-11-14T11:56:39.972392Z",
+      "alias": "Seven Continents Geography Song"
+    },
+    "X6BE4VcYngQ": {
+      "id": "X6BE4VcYngQ",
+      "title": "Five Oceans Song",
+      "channelTitle": "Hopscotch Songs",
+      "thumbnailUrl": "https://i.ytimg.com/vi/X6BE4VcYngQ/mqdefault.jpg",
+      "durationSeconds": 138,
+      "embeddable": true,
+      "addedAt": "2026-11-14T11:56:39.972392Z",
+      "alias": "Five Oceans Song"
+    },
+    "ALmFA3P0urM": {
+      "id": "ALmFA3P0urM",
+      "title": "50 States and Capitals Song",
+      "channelTitle": "Hopscotch Songs",
+      "thumbnailUrl": "https://i.ytimg.com/vi/ALmFA3P0urM/mqdefault.jpg",
+      "durationSeconds": 261,
+      "embeddable": true,
+      "addedAt": "2026-11-14T11:56:39.972392Z",
+      "alias": "50 States and Capitals Song"
+    },
+    "0iKObc8sCMg": {
+      "id": "0iKObc8sCMg",
+      "title": "Countries and Capitals of Europe Song",
+      "channelTitle": "Hopscotch Songs",
+      "thumbnailUrl": "https://i.ytimg.com/vi/0iKObc8sCMg/mqdefault.jpg",
+      "durationSeconds": 310,
+      "embeddable": true,
+      "addedAt": "2026-11-14T11:56:39.972392Z",
+      "alias": "Countries and Capitals of Europe Song"
+    },
+    "Fkf74l9_gAA": {
+      "id": "Fkf74l9_gAA",
+      "title": "👉 Learn South America 🌎 | Countries & Capitals Song for Kids",
+      "channelTitle": "Hopscotch Songs",
+      "thumbnailUrl": "https://i.ytimg.com/vi/Fkf74l9_gAA/mqdefault.jpg",
+      "durationSeconds": 242,
+      "embeddable": true,
+      "addedAt": "2026-11-14T11:56:39.972392Z",
+      "alias": "👉 Learn South America 🌎 | Countries & Capitals Song for Kids"
+    },
+    "5lHXd1cJcMQ": {
+      "id": "5lHXd1cJcMQ",
+      "title": "The Fractions Song",
+      "channelTitle": "Hopscotch Songs",
+      "thumbnailUrl": "https://i.ytimg.com/vi/5lHXd1cJcMQ/mqdefault.jpg",
+      "durationSeconds": 157,
+      "embeddable": true,
+      "addedAt": "2026-11-14T11:56:39.972392Z",
+      "alias": "The Fractions Song"
+    },
+    "At0quRa90rs": {
+      "id": "At0quRa90rs",
+      "title": "Doubles Addition Facts Song",
+      "channelTitle": "Hopscotch Songs",
+      "thumbnailUrl": "https://i.ytimg.com/vi/At0quRa90rs/mqdefault.jpg",
+      "durationSeconds": 116,
+      "embeddable": true,
+      "addedAt": "2026-11-14T11:56:39.972392Z",
+      "alias": "Doubles Addition Facts Song"
+    },
+    "1nJ5VbyD6tY": {
+      "id": "1nJ5VbyD6tY",
+      "title": "2D Shapes Song",
+      "channelTitle": "Hopscotch Songs",
+      "thumbnailUrl": "https://i.ytimg.com/vi/1nJ5VbyD6tY/mqdefault.jpg",
+      "durationSeconds": 197,
+      "embeddable": true,
+      "addedAt": "2026-11-14T11:56:39.972392Z",
+      "alias": "2D Shapes Song"
+    },
+    "74JhwbsVXQ8": {
+      "id": "74JhwbsVXQ8",
+      "title": "3D Shapes Song",
+      "channelTitle": "Hopscotch Songs",
+      "thumbnailUrl": "https://i.ytimg.com/vi/74JhwbsVXQ8/mqdefault.jpg",
+      "durationSeconds": 232,
+      "embeddable": true,
+      "addedAt": "2026-11-14T11:56:39.972392Z",
+      "alias": "3D Shapes Song"
+    },
+    "8nokRGhevCw": {
+      "id": "8nokRGhevCw",
+      "title": "Count by 2s | Multiplication Song for Kids",
+      "channelTitle": "Hopscotch Songs",
+      "thumbnailUrl": "https://i.ytimg.com/vi/8nokRGhevCw/mqdefault.jpg",
+      "durationSeconds": 103,
+      "embeddable": true,
+      "addedAt": "2026-11-14T11:56:39.972392Z",
+      "alias": "Count by 2s | Multiplication Song for Kids"
+    },
+    "H0uqrB01zus": {
+      "id": "H0uqrB01zus",
+      "title": "Count by 3s Song",
+      "channelTitle": "Hopscotch Songs",
+      "thumbnailUrl": "https://i.ytimg.com/vi/H0uqrB01zus/mqdefault.jpg",
+      "durationSeconds": 122,
+      "embeddable": true,
+      "addedAt": "2026-11-14T11:56:39.972392Z",
+      "alias": "Count by 3s Song"
+    },
+    "C14BUe6P-UQ": {
+      "id": "C14BUe6P-UQ",
+      "title": "Count by 4s Song | Multiplication song for kids",
+      "channelTitle": "Hopscotch Songs",
+      "thumbnailUrl": "https://i.ytimg.com/vi/C14BUe6P-UQ/mqdefault.jpg",
+      "durationSeconds": 181,
+      "embeddable": true,
+      "addedAt": "2026-11-14T11:56:39.972392Z",
+      "alias": "Count by 4s Song | Multiplication song for kids"
+    },
+    "2rzFfWxsJgo": {
+      "id": "2rzFfWxsJgo",
+      "title": "Count by Fives Song / 5 Times Table Song",
+      "channelTitle": "Hopscotch Songs",
+      "thumbnailUrl": "https://i.ytimg.com/vi/2rzFfWxsJgo/mqdefault.jpg",
+      "durationSeconds": 104,
+      "embeddable": true,
+      "addedAt": "2026-11-14T11:56:39.972392Z",
+      "alias": "Count by Fives Song / 5 Times Table Song"
+    },
+    "7EghtKul1ok": {
+      "id": "7EghtKul1ok",
+      "title": "Count by 6s",
+      "channelTitle": "Hopscotch Songs",
+      "thumbnailUrl": "https://i.ytimg.com/vi/7EghtKul1ok/mqdefault.jpg",
+      "durationSeconds": 101,
+      "embeddable": true,
+      "addedAt": "2026-11-14T11:56:39.972392Z",
+      "alias": "Count by 6s"
+    },
+    "5fxXzwRhdwQ": {
+      "id": "5fxXzwRhdwQ",
+      "title": "Count by 7s Song (featuring Yahosh)",
+      "channelTitle": "Hopscotch Songs",
+      "thumbnailUrl": "https://i.ytimg.com/vi/5fxXzwRhdwQ/mqdefault.jpg",
+      "durationSeconds": 126,
+      "embeddable": true,
+      "addedAt": "2026-11-14T11:56:39.972392Z",
+      "alias": "Count by 7s Song (featuring Yahosh)"
+    },
+    "dllKdAx8A4I": {
+      "id": "dllKdAx8A4I",
+      "title": "Count by 8s Song",
+      "channelTitle": "Hopscotch Songs",
+      "thumbnailUrl": "https://i.ytimg.com/vi/dllKdAx8A4I/mqdefault.jpg",
+      "durationSeconds": 130,
+      "embeddable": true,
+      "addedAt": "2026-11-14T11:56:39.972392Z",
+      "alias": "Count by 8s Song"
+    },
+    "MbBomi5S7-8": {
+      "id": "MbBomi5S7-8",
+      "title": "Count by 9s | Multiplication Song for Kids",
+      "channelTitle": "Hopscotch Songs",
+      "thumbnailUrl": "https://i.ytimg.com/vi/MbBomi5S7-8/mqdefault.jpg",
+      "durationSeconds": 136,
+      "embeddable": true,
+      "addedAt": "2026-11-14T11:56:39.972392Z",
+      "alias": "Count by 9s | Multiplication Song for Kids"
+    },
+    "BokH3_zaLiA": {
+      "id": "BokH3_zaLiA",
+      "title": "Count By Tens | Multiplication Song for Kids",
+      "channelTitle": "Hopscotch Songs",
+      "thumbnailUrl": "https://i.ytimg.com/vi/BokH3_zaLiA/mqdefault.jpg",
+      "durationSeconds": 90,
+      "embeddable": true,
+      "addedAt": "2026-11-14T11:56:39.972392Z",
+      "alias": "Count By Tens | Multiplication Song for Kids"
+    },
+    "wnkAKRzC_1M": {
+      "id": "wnkAKRzC_1M",
+      "title": "Count by 11s Song",
+      "channelTitle": "Hopscotch Songs",
+      "thumbnailUrl": "https://i.ytimg.com/vi/wnkAKRzC_1M/mqdefault.jpg",
+      "durationSeconds": 98,
+      "embeddable": true,
+      "addedAt": "2026-11-14T11:56:39.972392Z",
+      "alias": "Count by 11s Song"
+    },
+    "ppp4_bMmtJM": {
+      "id": "ppp4_bMmtJM",
+      "title": "Count by 12s Song",
+      "channelTitle": "Hopscotch Songs",
+      "thumbnailUrl": "https://i.ytimg.com/vi/ppp4_bMmtJM/mqdefault.jpg",
+      "durationSeconds": 208,
+      "embeddable": true,
+      "addedAt": "2026-11-14T11:56:39.972392Z",
+      "alias": "Count by 12s Song"
+    },
+    "nMJ_ZILYsgo": {
+      "id": "nMJ_ZILYsgo",
+      "title": "Write 0 (Zero) - Number Formation Song",
+      "channelTitle": "Hopscotch Songs",
+      "thumbnailUrl": "https://i.ytimg.com/vi/nMJ_ZILYsgo/mqdefault.jpg",
+      "durationSeconds": 102,
+      "embeddable": true,
+      "addedAt": "2026-11-14T11:56:39.972392Z",
+      "alias": "Write 0 (Zero) - Number Formation Song"
+    },
+    "TkA5EvrcdGA": {
+      "id": "TkA5EvrcdGA",
+      "title": "Write 1 (One) - Number Formation Song",
+      "channelTitle": "Hopscotch Songs",
+      "thumbnailUrl": "https://i.ytimg.com/vi/TkA5EvrcdGA/mqdefault.jpg",
+      "durationSeconds": 81,
+      "embeddable": true,
+      "addedAt": "2026-11-14T11:56:39.972392Z",
+      "alias": "Write 1 (One) - Number Formation Song"
+    },
+    "JNBqm-3Ra8E": {
+      "id": "JNBqm-3Ra8E",
+      "title": "Write 2 (Two) - Number Formation Song",
+      "channelTitle": "Hopscotch Songs",
+      "thumbnailUrl": "https://i.ytimg.com/vi/JNBqm-3Ra8E/mqdefault.jpg",
+      "durationSeconds": 109,
+      "embeddable": true,
+      "addedAt": "2026-11-14T11:56:39.972392Z",
+      "alias": "Write 2 (Two) - Number Formation Song"
+    },
+    "HXffojp_SbE": {
+      "id": "HXffojp_SbE",
+      "title": "Write 3 (Three) - Number Formation Song",
+      "channelTitle": "Hopscotch Songs",
+      "thumbnailUrl": "https://i.ytimg.com/vi/HXffojp_SbE/mqdefault.jpg",
+      "durationSeconds": 108,
+      "embeddable": true,
+      "addedAt": "2026-11-14T11:56:39.972392Z",
+      "alias": "Write 3 (Three) - Number Formation Song"
+    },
+    "FRELCXOjo-M": {
+      "id": "FRELCXOjo-M",
+      "title": "Write 4 (Four) - Number Formation Song",
+      "channelTitle": "Hopscotch Songs",
+      "thumbnailUrl": "https://i.ytimg.com/vi/FRELCXOjo-M/mqdefault.jpg",
+      "durationSeconds": 105,
+      "embeddable": true,
+      "addedAt": "2026-11-14T11:56:39.972392Z",
+      "alias": "Write 4 (Four) - Number Formation Song"
+    },
+    "UF3PrZ36mN8": {
+      "id": "UF3PrZ36mN8",
+      "title": "Write 5 (Five) - Number Formation Song",
+      "channelTitle": "Hopscotch Songs",
+      "thumbnailUrl": "https://i.ytimg.com/vi/UF3PrZ36mN8/mqdefault.jpg",
+      "durationSeconds": 95,
+      "embeddable": true,
+      "addedAt": "2026-11-14T11:56:39.972392Z",
+      "alias": "Write 5 (Five) - Number Formation Song"
+    },
+    "ypZqKZhIaQQ": {
+      "id": "ypZqKZhIaQQ",
+      "title": "Write 6 (Six) - Number Formation Song",
+      "channelTitle": "Hopscotch Songs",
+      "thumbnailUrl": "https://i.ytimg.com/vi/ypZqKZhIaQQ/mqdefault.jpg",
+      "durationSeconds": 101,
+      "embeddable": true,
+      "addedAt": "2026-11-14T11:56:39.972392Z",
+      "alias": "Write 6 (Six) - Number Formation Song"
+    },
+    "bxOomrnj5sA": {
+      "id": "bxOomrnj5sA",
+      "title": "Write 7 (Seven) - Number Formation Song",
+      "channelTitle": "Hopscotch Songs",
+      "thumbnailUrl": "https://i.ytimg.com/vi/bxOomrnj5sA/mqdefault.jpg",
+      "durationSeconds": 103,
+      "embeddable": true,
+      "addedAt": "2026-11-14T11:56:39.972392Z",
+      "alias": "Write 7 (Seven) - Number Formation Song"
+    },
+    "2G-kkHbFiRU": {
+      "id": "2G-kkHbFiRU",
+      "title": "Write 8 (Eight) - Number Formation Song",
+      "channelTitle": "Hopscotch Songs",
+      "thumbnailUrl": "https://i.ytimg.com/vi/2G-kkHbFiRU/mqdefault.jpg",
+      "durationSeconds": 106,
+      "embeddable": true,
+      "addedAt": "2026-11-14T11:56:39.972392Z",
+      "alias": "Write 8 (Eight) - Number Formation Song"
+    },
+    "J1pd_IoW96Q": {
+      "id": "J1pd_IoW96Q",
+      "title": "Write 9 Nine   Number Formation Song",
+      "channelTitle": "Hopscotch Songs",
+      "thumbnailUrl": "https://i.ytimg.com/vi/J1pd_IoW96Q/mqdefault.jpg",
+      "durationSeconds": 103,
+      "embeddable": true,
+      "addedAt": "2026-11-14T11:56:39.972392Z",
+      "alias": "Write 9 Nine   Number Formation Song"
+    },
+    "kVwrNKUw7sg": {
+      "id": "kVwrNKUw7sg",
+      "title": "Alphabet Phonics Song",
+      "channelTitle": "Hopscotch Songs",
+      "thumbnailUrl": "https://i.ytimg.com/vi/kVwrNKUw7sg/mqdefault.jpg",
+      "durationSeconds": 162,
+      "embeddable": true,
+      "addedAt": "2026-11-14T11:56:39.972392Z",
+      "alias": "Alphabet Phonics Song"
+    },
+    "f_VzZ3BUSRI": {
+      "id": "f_VzZ3BUSRI",
+      "title": "The G and C Shanty",
+      "channelTitle": "Hopscotch Songs",
+      "thumbnailUrl": "https://i.ytimg.com/vi/f_VzZ3BUSRI/mqdefault.jpg",
+      "durationSeconds": 150,
+      "embeddable": true,
+      "addedAt": "2026-11-14T11:56:39.972392Z",
+      "alias": "The G and C Shanty"
+    },
+    "h9zD7BTEstA": {
+      "id": "h9zD7BTEstA",
+      "title": "Sentence Song (US Version)",
+      "channelTitle": "Hopscotch Songs",
+      "thumbnailUrl": "https://i.ytimg.com/vi/h9zD7BTEstA/mqdefault.jpg",
+      "durationSeconds": 119,
+      "embeddable": true,
+      "addedAt": "2026-11-14T11:56:39.972392Z",
+      "alias": "Sentence Song (US Version)"
+    },
+    "E4_flsnd65Y": {
+      "id": "E4_flsnd65Y",
+      "title": "Parts of Speech League Song",
+      "channelTitle": "Hopscotch Songs",
+      "thumbnailUrl": "https://i.ytimg.com/vi/E4_flsnd65Y/mqdefault.jpg",
+      "durationSeconds": 196,
+      "embeddable": true,
+      "addedAt": "2026-11-14T11:56:39.972392Z",
+      "alias": "Parts of Speech League Song"
+    },
+    "hyh_FvdoMh0": {
+      "id": "hyh_FvdoMh0",
+      "title": "Antonyms (The Opposites Song)",
+      "channelTitle": "Hopscotch Songs",
+      "thumbnailUrl": "https://i.ytimg.com/vi/hyh_FvdoMh0/mqdefault.jpg",
+      "durationSeconds": 185,
+      "embeddable": true,
+      "addedAt": "2026-11-14T11:56:39.972392Z",
+      "alias": "Antonyms (The Opposites Song)"
+    },
+    "6LICOpOhXoc": {
+      "id": "6LICOpOhXoc",
+      "title": "The Synonyms Song",
+      "channelTitle": "Hopscotch Songs",
+      "thumbnailUrl": "https://i.ytimg.com/vi/6LICOpOhXoc/mqdefault.jpg",
+      "durationSeconds": 154,
+      "embeddable": true,
+      "addedAt": "2026-11-14T11:56:39.972392Z",
+      "alias": "The Synonyms Song"
+    },
+    "mku7zTmUcUU": {
+      "id": "mku7zTmUcUU",
+      "title": "The Colors Song",
+      "channelTitle": "Hopscotch Songs",
+      "thumbnailUrl": "https://i.ytimg.com/vi/mku7zTmUcUU/mqdefault.jpg",
+      "durationSeconds": 186,
+      "embeddable": true,
+      "addedAt": "2026-11-14T11:56:39.972392Z",
+      "alias": "The Colors Song"
+    },
+    "45LkeJKBBKQ": {
+      "id": "45LkeJKBBKQ",
+      "title": "The Color Red Song",
+      "channelTitle": "Hopscotch Songs",
+      "thumbnailUrl": "https://i.ytimg.com/vi/45LkeJKBBKQ/mqdefault.jpg",
+      "durationSeconds": 73,
+      "embeddable": true,
+      "addedAt": "2026-11-14T11:56:39.972392Z",
+      "alias": "The Color Red Song"
+    },
+    "5ENFXGOUoMU": {
+      "id": "5ENFXGOUoMU",
+      "title": "The Color Orange Song",
+      "channelTitle": "Hopscotch Songs",
+      "thumbnailUrl": "https://i.ytimg.com/vi/5ENFXGOUoMU/mqdefault.jpg",
+      "durationSeconds": 77,
+      "embeddable": true,
+      "addedAt": "2026-11-14T11:56:39.972392Z",
+      "alias": "The Color Orange Song"
+    },
+    "rPp47Qb9AAE": {
+      "id": "rPp47Qb9AAE",
+      "title": "The Color Yellow Song",
+      "channelTitle": "Hopscotch Songs",
+      "thumbnailUrl": "https://i.ytimg.com/vi/rPp47Qb9AAE/mqdefault.jpg",
+      "durationSeconds": 74,
+      "embeddable": true,
+      "addedAt": "2026-11-14T11:56:39.972392Z",
+      "alias": "The Color Yellow Song"
+    },
+    "ifXjwC322Oc": {
+      "id": "ifXjwC322Oc",
+      "title": "The Color Green Song",
+      "channelTitle": "Hopscotch Songs",
+      "thumbnailUrl": "https://i.ytimg.com/vi/ifXjwC322Oc/mqdefault.jpg",
+      "durationSeconds": 73,
+      "embeddable": true,
+      "addedAt": "2026-11-14T11:56:39.972392Z",
+      "alias": "The Color Green Song"
+    },
+    "TXwty8kn3Hs": {
+      "id": "TXwty8kn3Hs",
+      "title": "The Color Blue Song",
+      "channelTitle": "Hopscotch Songs",
+      "thumbnailUrl": "https://i.ytimg.com/vi/TXwty8kn3Hs/mqdefault.jpg",
+      "durationSeconds": 80,
+      "embeddable": true,
+      "addedAt": "2026-11-14T11:56:39.972392Z",
+      "alias": "The Color Blue Song"
+    },
+    "C5iIFw-yYH0": {
+      "id": "C5iIFw-yYH0",
+      "title": "The Purple Song",
+      "channelTitle": "Hopscotch Songs",
+      "thumbnailUrl": "https://i.ytimg.com/vi/C5iIFw-yYH0/mqdefault.jpg",
+      "durationSeconds": 97,
+      "embeddable": true,
+      "addedAt": "2026-11-14T11:56:39.972392Z",
+      "alias": "The Purple Song"
+    },
+    "uOcFly8VHfg": {
+      "id": "uOcFly8VHfg",
+      "title": "The Color Black Song",
+      "channelTitle": "Hopscotch Songs",
+      "thumbnailUrl": "https://i.ytimg.com/vi/uOcFly8VHfg/mqdefault.jpg",
+      "durationSeconds": 69,
+      "embeddable": true,
+      "addedAt": "2026-11-14T11:56:39.972392Z",
+      "alias": "The Color Black Song"
+    },
+    "MZ68INN8C_8": {
+      "id": "MZ68INN8C_8",
+      "title": "The Color Brown Song",
+      "channelTitle": "Hopscotch Songs",
+      "thumbnailUrl": "https://i.ytimg.com/vi/MZ68INN8C_8/mqdefault.jpg",
+      "durationSeconds": 72,
+      "embeddable": true,
+      "addedAt": "2026-11-14T11:56:39.972392Z",
+      "alias": "The Color Brown Song"
+    },
+    "X1spCJWBwis": {
+      "id": "X1spCJWBwis",
+      "title": "The Color White Song",
+      "channelTitle": "Hopscotch Songs",
+      "thumbnailUrl": "https://i.ytimg.com/vi/X1spCJWBwis/mqdefault.jpg",
+      "durationSeconds": 76,
+      "embeddable": true,
+      "addedAt": "2026-11-14T11:56:39.972392Z",
+      "alias": "The Color White Song"
+    },
+    "EV7_tIdYuvY": {
+      "id": "EV7_tIdYuvY",
+      "title": "The Feelings Song",
+      "channelTitle": "Hopscotch Songs",
+      "thumbnailUrl": "https://i.ytimg.com/vi/EV7_tIdYuvY/mqdefault.jpg",
+      "durationSeconds": 269,
+      "embeddable": true,
+      "addedAt": "2026-11-14T11:56:39.972392Z",
+      "alias": "The Feelings Song"
+    },
+    "aSFvJbSQdA4": {
+      "id": "aSFvJbSQdA4",
+      "title": "The Boundaries Song - \"That's a Boundary.\" | Safety Song for Kids",
+      "channelTitle": "Hopscotch Songs",
+      "thumbnailUrl": "https://i.ytimg.com/vi/aSFvJbSQdA4/mqdefault.jpg",
+      "durationSeconds": 181,
+      "embeddable": true,
+      "addedAt": "2026-11-14T11:56:39.972392Z",
+      "alias": "The Boundaries Song - \"That's a Boundary.\" | Safety Song for Kids"
+    },
+    "HKL0SlrPcnU": {
+      "id": "HKL0SlrPcnU",
+      "title": "Everybody Makes Mistakes Song",
+      "channelTitle": "Hopscotch Songs",
+      "thumbnailUrl": "https://i.ytimg.com/vi/HKL0SlrPcnU/mqdefault.jpg",
+      "durationSeconds": 270,
+      "embeddable": true,
+      "addedAt": "2026-11-14T11:56:39.972392Z",
+      "alias": "Everybody Makes Mistakes Song"
+    },
+    "T2KRWgXhTL4": {
+      "id": "T2KRWgXhTL4",
+      "title": "It's OK to Disagree | Communication Song | Hopscotch",
+      "channelTitle": "Hopscotch Songs",
+      "thumbnailUrl": "https://i.ytimg.com/vi/T2KRWgXhTL4/mqdefault.jpg",
+      "durationSeconds": 267,
+      "embeddable": true,
+      "addedAt": "2026-11-14T11:56:39.972392Z",
+      "alias": "It's OK to Disagree | Communication Song | Hopscotch"
+    },
+    "1sqcXVLS1cw": {
+      "id": "1sqcXVLS1cw",
+      "title": "I Am a Friend | Positive Affirmations Song for Kids | Hopscotch",
+      "channelTitle": "Hopscotch Songs",
+      "thumbnailUrl": "https://i.ytimg.com/vi/1sqcXVLS1cw/mqdefault.jpg",
+      "durationSeconds": 176,
+      "embeddable": true,
+      "addedAt": "2026-11-14T11:56:39.972392Z",
+      "alias": "I Am a Friend | Positive Affirmations Song for Kids | Hopscotch"
+    },
+    "f09CESMByLg": {
+      "id": "f09CESMByLg",
+      "title": "I am Enough | Positive Affirmations Song",
+      "channelTitle": "Hopscotch Songs",
+      "thumbnailUrl": "https://i.ytimg.com/vi/f09CESMByLg/mqdefault.jpg",
+      "durationSeconds": 164,
+      "embeddable": true,
+      "addedAt": "2026-11-14T11:56:39.972392Z",
+      "alias": "I am Enough | Positive Affirmations Song"
+    },
+    "U6WEEFM1ZvY": {
+      "id": "U6WEEFM1ZvY",
+      "title": "This is My Body | Body Image & Self-Esteem Song for Kids",
+      "channelTitle": "Hopscotch Songs",
+      "thumbnailUrl": "https://i.ytimg.com/vi/U6WEEFM1ZvY/mqdefault.jpg",
+      "durationSeconds": 237,
+      "embeddable": true,
+      "addedAt": "2026-11-14T11:56:39.972392Z",
+      "alias": "This is My Body | Body Image & Self-Esteem Song for Kids"
+    },
+    "AVGsBtyejPs": {
+      "id": "AVGsBtyejPs",
+      "title": "I Am Strong 💪 | Growth Mindset Song for Kids I Can Do Hard Things",
+      "channelTitle": "Hopscotch Songs",
+      "thumbnailUrl": "https://i.ytimg.com/vi/AVGsBtyejPs/mqdefault.jpg",
+      "durationSeconds": 175,
+      "embeddable": true,
+      "addedAt": "2026-11-14T11:56:39.972392Z",
+      "alias": "I Am Strong 💪 | Growth Mindset Song for Kids I Can Do Hard Things"
+    },
+    "wuQqnbsbxhk": {
+      "id": "wuQqnbsbxhk",
+      "title": "Learning Skills Song for Kids / The Good Learner Song",
+      "channelTitle": "Hopscotch Songs",
+      "thumbnailUrl": "https://i.ytimg.com/vi/wuQqnbsbxhk/mqdefault.jpg",
+      "durationSeconds": 71,
+      "embeddable": true,
+      "addedAt": "2026-11-14T11:56:39.972392Z",
+      "alias": "Learning Skills Song for Kids / The Good Learner Song"
+    },
+    "QJHRWyAqrpM": {
+      "id": "QJHRWyAqrpM",
+      "title": "School Rules Song | Respect, Integrity, Safety & Empathy | R.I.S.E.",
+      "channelTitle": "Hopscotch Songs",
+      "thumbnailUrl": "https://i.ytimg.com/vi/QJHRWyAqrpM/mqdefault.jpg",
+      "durationSeconds": 113,
+      "embeddable": true,
+      "addedAt": "2026-11-14T11:56:39.972392Z",
+      "alias": "School Rules Song | Respect, Integrity, Safety & Empathy | R.I.S.E."
+    },
+    "zNfgjx-_UcU": {
+      "id": "zNfgjx-_UcU",
+      "title": "Telling Time Song",
+      "channelTitle": "Hopscotch Songs",
+      "thumbnailUrl": "https://i.ytimg.com/vi/zNfgjx-_UcU/mqdefault.jpg",
+      "durationSeconds": 188,
+      "embeddable": true,
+      "addedAt": "2026-11-14T11:56:39.972392Z",
+      "alias": "Telling Time Song"
+    },
+    "RrlHfdFBW1k": {
+      "id": "RrlHfdFBW1k",
+      "title": "Days of the Week Song",
+      "channelTitle": "Hopscotch Songs",
+      "thumbnailUrl": "https://i.ytimg.com/vi/RrlHfdFBW1k/mqdefault.jpg",
+      "durationSeconds": 119,
+      "embeddable": true,
+      "addedAt": "2026-11-14T11:56:39.972392Z",
+      "alias": "Days of the Week Song"
+    },
+    "Pq4VC0Uul6w": {
+      "id": "Pq4VC0Uul6w",
+      "title": "The Months of the Year Song",
+      "channelTitle": "Hopscotch Songs",
+      "thumbnailUrl": "https://i.ytimg.com/vi/Pq4VC0Uul6w/mqdefault.jpg",
+      "durationSeconds": 143,
+      "embeddable": true,
+      "addedAt": "2026-11-14T11:56:39.972392Z",
+      "alias": "The Months of the Year Song"
+    },
+    "_xziERF7ERk": {
+      "id": "_xziERF7ERk",
+      "title": "The Handwashing Song",
+      "channelTitle": "Hopscotch Songs",
+      "thumbnailUrl": "https://i.ytimg.com/vi/_xziERF7ERk/mqdefault.jpg",
+      "durationSeconds": 81,
+      "embeddable": true,
+      "addedAt": "2026-11-14T11:56:39.972392Z",
+      "alias": "The Handwashing Song"
+    },
+    "LLZcFwwj0Vo": {
+      "id": "LLZcFwwj0Vo",
+      "title": "Clean Up Song",
+      "channelTitle": "Hopscotch Songs",
+      "thumbnailUrl": "https://i.ytimg.com/vi/LLZcFwwj0Vo/mqdefault.jpg",
+      "durationSeconds": 201,
+      "embeddable": true,
+      "addedAt": "2026-11-14T11:56:39.972392Z",
+      "alias": "Clean Up Song"
+    },
+    "JVY4tj-JTBc": {
+      "id": "JVY4tj-JTBc",
+      "title": "The Instruments of the Orchestra Song",
+      "channelTitle": "Hopscotch Songs",
+      "thumbnailUrl": "https://i.ytimg.com/vi/JVY4tj-JTBc/mqdefault.jpg",
+      "durationSeconds": 287,
+      "embeddable": true,
+      "addedAt": "2026-11-14T11:56:39.972392Z",
+      "alias": "The Instruments of the Orchestra Song"
     }
   },
   "videoOrder": [
@@ -56445,7 +57498,88 @@
     "FLb8TJ6-Z2M",
     "780_q_GQLrE",
     "FI2fPbM9rW4",
-    "l9wEdyYbEMA"
+    "l9wEdyYbEMA",
+    "bOKGWaXBR_c",
+    "ws3kWuMi0Y8",
+    "RvfVTPYw-kA",
+    "4srrN7uUAsU",
+    "m2XzeJQOY4g",
+    "IKXP3vGy0as",
+    "P9ptHAClC4Q",
+    "bXhtViWYlXs",
+    "byvf7jwdvOI",
+    "gBbFxl6Oy94",
+    "cn9PhiDJp-A",
+    "oK7vOXsPk8Q",
+    "Iq6Oy_lHneY",
+    "t7QdjmNTvZg",
+    "SYsflJxCbQg",
+    "9eu1bbOy5xw",
+    "PrGjAbFNB-M",
+    "Ra7Bax6rGoQ",
+    "c_r3dG53vjQ",
+    "PzqdDdxr9VI",
+    "X6BE4VcYngQ",
+    "ALmFA3P0urM",
+    "0iKObc8sCMg",
+    "Fkf74l9_gAA",
+    "5lHXd1cJcMQ",
+    "At0quRa90rs",
+    "1nJ5VbyD6tY",
+    "74JhwbsVXQ8",
+    "8nokRGhevCw",
+    "H0uqrB01zus",
+    "C14BUe6P-UQ",
+    "2rzFfWxsJgo",
+    "7EghtKul1ok",
+    "5fxXzwRhdwQ",
+    "dllKdAx8A4I",
+    "MbBomi5S7-8",
+    "BokH3_zaLiA",
+    "wnkAKRzC_1M",
+    "ppp4_bMmtJM",
+    "nMJ_ZILYsgo",
+    "TkA5EvrcdGA",
+    "JNBqm-3Ra8E",
+    "HXffojp_SbE",
+    "FRELCXOjo-M",
+    "UF3PrZ36mN8",
+    "ypZqKZhIaQQ",
+    "bxOomrnj5sA",
+    "2G-kkHbFiRU",
+    "J1pd_IoW96Q",
+    "kVwrNKUw7sg",
+    "f_VzZ3BUSRI",
+    "h9zD7BTEstA",
+    "E4_flsnd65Y",
+    "hyh_FvdoMh0",
+    "6LICOpOhXoc",
+    "mku7zTmUcUU",
+    "45LkeJKBBKQ",
+    "5ENFXGOUoMU",
+    "rPp47Qb9AAE",
+    "ifXjwC322Oc",
+    "TXwty8kn3Hs",
+    "C5iIFw-yYH0",
+    "uOcFly8VHfg",
+    "MZ68INN8C_8",
+    "X1spCJWBwis",
+    "EV7_tIdYuvY",
+    "aSFvJbSQdA4",
+    "HKL0SlrPcnU",
+    "T2KRWgXhTL4",
+    "1sqcXVLS1cw",
+    "f09CESMByLg",
+    "U6WEEFM1ZvY",
+    "AVGsBtyejPs",
+    "wuQqnbsbxhk",
+    "QJHRWyAqrpM",
+    "zNfgjx-_UcU",
+    "RrlHfdFBW1k",
+    "Pq4VC0Uul6w",
+    "_xziERF7ERk",
+    "LLZcFwwj0Vo",
+    "JVY4tj-JTBc"
   ],
   "blacklist": [
     "f37270ba-74ce-4b46-bea1-a5fc23817dfd"
