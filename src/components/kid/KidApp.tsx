@@ -1,15 +1,17 @@
-import { useMemo, useRef, useState } from 'react'
+import { useEffect, useMemo, useRef, useState } from 'react'
 import { useAppData } from '../../state/useAppData'
 import { useSession } from '../../state/useSession'
+import { useWatchHistory } from '../../state/history'
 import { StartPage, type FeedItem } from './StartPage'
 import { HomeView } from './HomeView'
 import { VideoGrid } from './VideoGrid'
 import { PlayerView } from './PlayerView'
+import type { HistoryItem } from './HistoryRow'
 import { SessionOverScreen } from './SessionOverlays'
 import type { AppData, Video } from '../../types'
 
 /** An active playback session: the playlist shown in the player's sidebar. */
-type PlayContext = { videos: Video[]; index: number; title: string; blacklisted: boolean }
+type PlayContext = { videos: Video[]; index: number; title: string; blacklisted: boolean; collectionId: string }
 /** Which sub-list grid is open. subId === null means the whole collection. */
 type Picked = { collectionId: string; subId: string | null }
 
@@ -70,6 +72,7 @@ export function KidApp({ onExitToParent }: { onExitToParent: () => void }) {
   const [view, setView] = useState<'start' | 'collections'>('start')
   const [picked, setPicked] = useState<Picked | null>(null)
   const [play, setPlay] = useState<PlayContext | null>(null)
+  const { entries: historyEntries, record } = useWatchHistory()
   const homeScroll = useRef(0)
   const startScroll = useRef(0)
 
@@ -88,7 +91,7 @@ export function KidApp({ onExitToParent }: { onExitToParent: () => void }) {
   }
 
   // Resolve the picked sub-list to its videos + a display title.
-  let pickedView: { title: string; videos: Video[]; blacklisted: boolean } | null = null
+  let pickedView: { title: string; videos: Video[]; blacklisted: boolean; collectionId: string } | null = null
   if (picked) {
     const collection = data.collections.find((c) => c.id === picked.collectionId)
     if (collection) {
@@ -97,14 +100,41 @@ export function KidApp({ onExitToParent }: { onExitToParent: () => void }) {
         : undefined
       const ids = sub ? sub.videoIds : collection.videoIds
       const title = sub ? `${collection.name} · ${sub.name}` : collection.name
-      pickedView = { title, videos: playable(ids), blacklisted: blacklist.includes(collection.id) }
+      pickedView = { title, videos: playable(ids), blacklisted: blacklist.includes(collection.id), collectionId: collection.id }
     }
   }
 
   const playFeedItem = (f: FeedItem) => {
     const videos = f.listVideoIds.map(videoById).filter((v): v is Video => Boolean(v))
     const index = Math.max(0, f.listVideoIds.indexOf(f.video.id))
-    setPlay({ videos, index, title: f.listTitle, blacklisted: blacklist.includes(f.collectionId) })
+    setPlay({ videos, index, title: f.listTitle, blacklisted: blacklist.includes(f.collectionId), collectionId: f.collectionId })
+  }
+
+  // Record every video that opens in the player (sidebar picks and Next too).
+  const current = play?.videos[play.index]
+  useEffect(() => {
+    if (!play || !current) return
+    record({ videoId: current.id, collectionId: play.collectionId, listTitle: play.title, listVideoIds: play.videos.map((v) => v.id) })
+  }, [current?.id])
+
+  // History entries still in the library and playable; a blacklisted collection's
+  // entries disappear once its one video for the session is used up.
+  const history = historyEntries
+    .map((e) => ({ e, video: videoById(e.videoId) }))
+    .filter((h): h is { e: typeof h.e; video: Video } =>
+      Boolean(h.video?.embeddable) && !(blacklist.includes(h.e.collectionId) && blacklistUsed))
+  const historyItems: HistoryItem[] = history.map(({ e, video }) => ({ video, listTitle: e.listTitle }))
+  const playHistory = (i: number) => {
+    const { e, video } = history[i]
+    const list = playable(e.listVideoIds)
+    const index = list.findIndex((v) => v.id === video.id)
+    setPlay({
+      videos: index >= 0 ? list : [video],
+      index: Math.max(0, index),
+      title: e.listTitle,
+      blacklisted: blacklist.includes(e.collectionId),
+      collectionId: e.collectionId,
+    })
   }
 
   return (
@@ -130,6 +160,7 @@ export function KidApp({ onExitToParent }: { onExitToParent: () => void }) {
               index: i,
               title: pickedView!.title,
               blacklisted: pickedView!.blacklisted,
+              collectionId: pickedView!.collectionId,
             })
           }
           onBack={() => setPicked(null)}
@@ -142,6 +173,8 @@ export function KidApp({ onExitToParent }: { onExitToParent: () => void }) {
           blacklist={blacklist}
           blacklistLocked={blacklistUsed}
           scrollRef={homeScroll}
+          history={historyItems}
+          onPickHistory={playHistory}
           onStart={() => setView('start')}
           onPickSub={(collectionId, subId) => setPicked({ collectionId, subId })}
           onExitToParent={onExitToParent}
@@ -150,6 +183,8 @@ export function KidApp({ onExitToParent }: { onExitToParent: () => void }) {
         <StartPage
           feed={feed}
           scrollRef={startScroll}
+          history={historyItems}
+          onPickHistory={playHistory}
           onPickVideo={playFeedItem}
           onBrowse={() => setView('collections')}
           onExitToParent={onExitToParent}

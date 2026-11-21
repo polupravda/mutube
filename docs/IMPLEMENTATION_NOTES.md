@@ -512,6 +512,24 @@ from `www.youtube.com/embed`.
 
 ---
 
+## 15. Watch history (browser session only)
+
+- **Ask:** a simple history, "a browser session is enough".
+- **Decision:** kept in `sessionStorage` ([src/state/history.ts](../src/state/history.ts)).
+  It survives a refresh but is gone when the tab closes, and it is never written
+  to the library JSON. Newest first, re-watching moves a video to the front,
+  capped at 40.
+- Every video that opens in the player is recorded (feed, grid, sidebar, Next,
+  auto-advance), together with the list it played from, so tapping it reopens the
+  player with the same sidebar.
+- Shown as a "🕘 Watched today" horizontal strip at the top of both home views
+  ([HistoryRow.tsx](../src/components/kid/HistoryRow.tsx)); hidden while empty.
+- Entries are resolved against the current library: removed or non-embeddable
+  videos drop out, and a blacklisted collection's entries hide once its one video
+  for the session is used up, so history can't bypass that limit.
+
+---
+
 ## Conventions for this doc
 
 - One section per feature/decision; newest at the bottom.

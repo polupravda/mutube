@@ -4,6 +4,7 @@ import { FloatingControls } from './FloatingControls'
 import { HeaderLogo } from './HeaderLogo'
 import { SessionControls } from './SessionControls'
 import { ViewToggle } from './ViewToggle'
+import { HistoryRow, type HistoryItem } from './HistoryRow'
 
 /** One suggested-feed card: a video plus the list it belongs to. */
 export type FeedItem = {
@@ -22,12 +23,16 @@ export type FeedItem = {
 export function StartPage({
   feed,
   scrollRef,
+  history,
+  onPickHistory,
   onPickVideo,
   onBrowse,
   onExitToParent,
 }: {
   feed: FeedItem[]
   scrollRef: MutableRefObject<number>
+  history: HistoryItem[]
+  onPickHistory: (index: number) => void
   onPickVideo: (item: FeedItem) => void
   onBrowse: () => void
   onExitToParent: () => void
@@ -54,6 +59,8 @@ export function StartPage({
       </header>
 
       <ViewToggle target="collections" onClick={onBrowse} />
+
+      <HistoryRow items={history} onPick={onPickHistory} />
 
       {feed.length === 0 ? (
         <div className="kid-empty">

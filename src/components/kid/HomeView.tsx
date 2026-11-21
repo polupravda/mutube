@@ -4,6 +4,7 @@ import { FloatingControls } from './FloatingControls'
 import { HeaderLogo } from './HeaderLogo'
 import { SessionControls } from './SessionControls'
 import { ViewToggle } from './ViewToggle'
+import { HistoryRow, type HistoryItem } from './HistoryRow'
 
 /**
  * Kid home screen: collections only. Each collection is shown as a section with
@@ -17,6 +18,8 @@ export function HomeView({
   blacklist,
   blacklistLocked,
   scrollRef,
+  history,
+  onPickHistory,
   onStart,
   onPickSub,
   onExitToParent,
@@ -26,6 +29,8 @@ export function HomeView({
   blacklist: string[]
   blacklistLocked: boolean
   scrollRef: MutableRefObject<number>
+  history: HistoryItem[]
+  onPickHistory: (index: number) => void
   onStart: () => void
   onPickSub: (collectionId: string, subId: string | null) => void
   onExitToParent: () => void
@@ -70,6 +75,8 @@ export function HomeView({
       </header>
 
       <ViewToggle target="mix" onClick={onStart} />
+
+      <HistoryRow items={history} onPick={onPickHistory} />
 
       {sections.length === 0 ? (
         <div className="kid-empty">
