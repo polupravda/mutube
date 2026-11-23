@@ -522,8 +522,14 @@ from `www.youtube.com/embed`.
 - Every video that opens in the player is recorded (feed, grid, sidebar, Next,
   auto-advance), together with the list it played from, so tapping it reopens the
   player with the same sidebar.
-- Shown as a "🕘 Watched today" horizontal strip at the top of both home views
-  ([HistoryRow.tsx](../src/components/kid/HistoryRow.tsx)); hidden while empty.
+- Opened from a 🕘 **History** button in the header of both home views. The page
+  ([HistoryView.tsx](../src/components/kid/HistoryView.tsx)) copies YouTube's
+  watch-history layout: one row per video with the thumbnail and duration on the
+  left and the title, source list and time watched on the right, grouped by day.
+  Back returns to whichever home view it was opened from. (A first version used
+  a strip on the home pages; replaced by the button on request.)
+- Read-only on purpose: there's no "clear" or "remove", so kids can't wipe it
+  before a grown-up looks.
 - Entries are resolved against the current library: removed or non-embeddable
   videos drop out, and a blacklisted collection's entries hide once its one video
   for the session is used up, so history can't bypass that limit.

@@ -4,7 +4,7 @@ import { FloatingControls } from './FloatingControls'
 import { HeaderLogo } from './HeaderLogo'
 import { SessionControls } from './SessionControls'
 import { ViewToggle } from './ViewToggle'
-import { HistoryRow, type HistoryItem } from './HistoryRow'
+import { HistoryButton } from './HistoryView'
 
 /** One suggested-feed card: a video plus the list it belongs to. */
 export type FeedItem = {
@@ -23,16 +23,14 @@ export type FeedItem = {
 export function StartPage({
   feed,
   scrollRef,
-  history,
-  onPickHistory,
+  onHistory,
   onPickVideo,
   onBrowse,
   onExitToParent,
 }: {
   feed: FeedItem[]
   scrollRef: MutableRefObject<number>
-  history: HistoryItem[]
-  onPickHistory: (index: number) => void
+  onHistory: () => void
   onPickVideo: (item: FeedItem) => void
   onBrowse: () => void
   onExitToParent: () => void
@@ -54,13 +52,12 @@ export function StartPage({
         {/* Already home: the logo just scrolls back to the top. */}
         <HeaderLogo onHome={() => window.scrollTo({ top: 0, behavior: 'smooth' })} />
         <span className="header-side header-right">
+          <HistoryButton onClick={onHistory} />
           <button className="parent-door" onClick={onExitToParent} aria-label="Parent area" title="Parent area">⚙</button>
         </span>
       </header>
 
       <ViewToggle target="collections" onClick={onBrowse} />
-
-      <HistoryRow items={history} onPick={onPickHistory} />
 
       {feed.length === 0 ? (
         <div className="kid-empty">

@@ -6,7 +6,7 @@ import { StartPage, type FeedItem } from './StartPage'
 import { HomeView } from './HomeView'
 import { VideoGrid } from './VideoGrid'
 import { PlayerView } from './PlayerView'
-import type { HistoryItem } from './HistoryRow'
+import { HistoryView, type HistoryItem } from './HistoryView'
 import { SessionOverScreen } from './SessionOverlays'
 import type { AppData, Video } from '../../types'
 
@@ -69,7 +69,9 @@ function buildFeed(data: AppData, blacklist: string[], cap = 120): FeedItem[] {
 export function KidApp({ onExitToParent }: { onExitToParent: () => void }) {
   const { data } = useAppData()
   const { blacklistUsed, markBlacklistUsed } = useSession()
-  const [view, setView] = useState<'start' | 'collections'>('start')
+  const [view, setView] = useState<'start' | 'collections' | 'history'>('start')
+  // Where the History page's Back button returns to.
+  const historyFrom = useRef<'start' | 'collections'>('start')
   const [picked, setPicked] = useState<Picked | null>(null)
   const [play, setPlay] = useState<PlayContext | null>(null)
   const { entries: historyEntries, record } = useWatchHistory()
@@ -123,7 +125,11 @@ export function KidApp({ onExitToParent }: { onExitToParent: () => void }) {
     .map((e) => ({ e, video: videoById(e.videoId) }))
     .filter((h): h is { e: typeof h.e; video: Video } =>
       Boolean(h.video?.embeddable) && !(blacklist.includes(h.e.collectionId) && blacklistUsed))
-  const historyItems: HistoryItem[] = history.map(({ e, video }) => ({ video, listTitle: e.listTitle }))
+  const historyItems: HistoryItem[] = history.map(({ e, video }) => ({ video, listTitle: e.listTitle, at: e.at }))
+  const openHistory = (from: 'start' | 'collections') => {
+    historyFrom.current = from
+    setView('history')
+  }
   const playHistory = (i: number) => {
     const { e, video } = history[i]
     const list = playable(e.listVideoIds)
@@ -166,6 +172,13 @@ export function KidApp({ onExitToParent }: { onExitToParent: () => void }) {
           onBack={() => setPicked(null)}
           onHome={goHome}
         />
+      ) : view === 'history' ? (
+        <HistoryView
+          items={historyItems}
+          onPick={playHistory}
+          onBack={() => setView(historyFrom.current)}
+          onHome={goHome}
+        />
       ) : view === 'collections' ? (
         <HomeView
           collections={data.collections}
@@ -173,8 +186,7 @@ export function KidApp({ onExitToParent }: { onExitToParent: () => void }) {
           blacklist={blacklist}
           blacklistLocked={blacklistUsed}
           scrollRef={homeScroll}
-          history={historyItems}
-          onPickHistory={playHistory}
+          onHistory={() => openHistory('collections')}
           onStart={() => setView('start')}
           onPickSub={(collectionId, subId) => setPicked({ collectionId, subId })}
           onExitToParent={onExitToParent}
@@ -183,8 +195,7 @@ export function KidApp({ onExitToParent }: { onExitToParent: () => void }) {
         <StartPage
           feed={feed}
           scrollRef={startScroll}
-          history={historyItems}
-          onPickHistory={playHistory}
+          onHistory={() => openHistory('start')}
           onPickVideo={playFeedItem}
           onBrowse={() => setView('collections')}
           onExitToParent={onExitToParent}
