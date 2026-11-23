@@ -1,0 +1,62 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 400">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#1b1a6b"/>
+      <stop offset="1" stop-color="#8a1fa8"/>
+    </linearGradient>
+    <radialGradient id="core">
+      <stop offset="0" stop-color="#ffe066" stop-opacity=".85"/>
+      <stop offset="1" stop-color="#ffe066" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="eglow">
+      <stop offset="0" stop-color="#7df9ff"/>
+      <stop offset="1" stop-color="#7df9ff" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect width="640" height="400" fill="url(#bg)"/>
+
+  <!-- tiny stars -->
+  <g fill="#fff">
+    <circle cx="60" cy="50" r="3"/><circle cx="140" cy="340" r="2.5"/><circle cx="580" cy="60" r="3"/>
+    <circle cx="600" cy="320" r="2.5"/><circle cx="470" cy="370" r="2"/><circle cx="90" cy="200" r="2"/>
+    <circle cx="520" cy="190" r="2" opacity=".7"/><circle cx="200" cy="30" r="2" opacity=".7"/>
+    <circle cx="420" cy="30" r="2.5" opacity=".8"/><circle cx="30" cy="300" r="2.5" opacity=".8"/>
+  </g>
+
+  <circle cx="320" cy="200" r="120" fill="url(#core)"/>
+
+  <!-- orbits + electrons -->
+  <g fill="none" stroke-width="9">
+    <g transform="rotate(0 320 200)">
+      <ellipse cx="320" cy="200" rx="172" ry="56" stroke="#5ce1e6"/>
+      <circle cx="492" cy="200" r="34" fill="url(#eglow)" stroke="none"/>
+      <circle cx="492" cy="200" r="15" fill="#7df9ff" stroke="none"/>
+    </g>
+    <g transform="rotate(60 320 200)">
+      <ellipse cx="320" cy="200" rx="172" ry="56" stroke="#ff7eb3"/>
+      <circle cx="148" cy="200" r="34" fill="url(#eglow)" stroke="none"/>
+      <circle cx="148" cy="200" r="15" fill="#ffb3d1" stroke="none"/>
+    </g>
+    <g transform="rotate(-60 320 200)">
+      <ellipse cx="320" cy="200" rx="172" ry="56" stroke="#b5f560"/>
+      <circle cx="320" cy="256" r="34" fill="url(#eglow)" stroke="none"/>
+      <circle cx="320" cy="256" r="15" fill="#d8ff8a" stroke="none"/>
+    </g>
+  </g>
+
+  <!-- nucleus -->
+  <g transform="translate(320 200) scale(1.25) translate(-318 -196)">
+  <g>
+    <circle cx="300" cy="186" r="24" fill="#4dabf7"/>
+    <circle cx="338" cy="184" r="24" fill="#ff4d6d"/>
+    <circle cx="296" cy="218" r="24" fill="#ff4d6d"/>
+    <circle cx="336" cy="218" r="24" fill="#4dabf7"/>
+    <circle cx="318" cy="170" r="22" fill="#ff4d6d"/>
+    <circle cx="318" cy="204" r="24" fill="#4dabf7"/>
+  </g>
+  <g fill="#fff" opacity=".55">
+    <circle cx="292" cy="178" r="6"/><circle cx="330" cy="176" r="6"/><circle cx="288" cy="210" r="6"/>
+    <circle cx="328" cy="210" r="6"/><circle cx="311" cy="162" r="6"/><circle cx="310" cy="196" r="6"/>
+  </g>
+  </g>
+</svg>

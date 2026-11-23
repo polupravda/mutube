@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 400">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#14bf96"/>
+      <stop offset="1" stop-color="#1c8be0"/>
+    </linearGradient>
+    <radialGradient id="glow">
+      <stop offset="0" stop-color="#fff6a8" stop-opacity=".9"/>
+      <stop offset="1" stop-color="#fff6a8" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect width="640" height="400" fill="url(#bg)"/>
+  <circle cx="600" cy="380" r="140" fill="#fff" opacity=".09"/>
+  <circle cx="40" cy="30" r="120" fill="#fff" opacity=".09"/>
+
+  <!-- lightbulb -->
+  <circle cx="320" cy="108" r="96" fill="url(#glow)"/>
+  <g stroke="#fff3a0" stroke-width="8" stroke-linecap="round">
+    <path d="M320 20v18M252 50l13 13M388 50l-13 13M232 112h18M390 112h18"/>
+  </g>
+  <circle cx="320" cy="108" r="46" fill="#FFD43B"/>
+  <circle cx="304" cy="92" r="12" fill="#fff" opacity=".7"/>
+  <rect x="300" y="146" width="40" height="24" rx="7" fill="#e3e8f0"/>
+  <path d="M300 156h40" stroke="#b9c2d0" stroke-width="4"/>
+
+  <!-- book -->
+  <path d="M146 196v122c58-16 122-14 174 6 52-20 116-22 174-6V196Z" fill="#0b5f7a"/>
+  <path d="M320 312c-50-20-108-22-160-6V184c52-16 110-14 160 6Z" fill="#fff"/>
+  <path d="M320 312c50-20 108-22 160-6V184c-52-16-110-14-160 6Z" fill="#f2fbff"/>
+  <path d="M320 190v122" stroke="#cfe3ee" stroke-width="4"/>
+  <g stroke="#a6d8ec" stroke-width="7" stroke-linecap="round">
+    <path d="M186 216c36-8 76-7 108 4M186 244c36-8 76-7 108 4M186 272c24-5 50-5 72 0"/>
+    <path d="M346 220c32-11 72-12 108-4M346 248c32-11 72-12 108-4M346 276c24-8 50-9 72-6"/>
+  </g>
+
+  <!-- pencil -->
+  <g transform="rotate(-35 520 250)">
+    <rect x="470" y="236" width="110" height="28" rx="4" fill="#ff8a3d"/>
+    <rect x="566" y="236" width="22" height="28" rx="5" fill="#ff5d8f"/>
+    <path d="M470 236l-30 14 30 14Z" fill="#ffd7a8"/>
+    <path d="M440 250l11-5v10Z" fill="#1f2a52"/>
+  </g>
+
+  <!-- floating symbols -->
+  <g font-family="Arial Rounded MT Bold, Arial, Helvetica, sans-serif" font-weight="700">
+    <text x="64" y="136" font-size="76" fill="#FFD43B">+</text>
+    <text x="520" y="118" font-size="70" fill="#fff">π</text>
+    <text x="62" y="300" font-size="64" fill="#ff8ab3">A</text>
+    <text x="150" y="88" font-size="48" fill="#fff" opacity=".85">3</text>
+    <text x="440" y="66" font-size="44" fill="#ff8ab3">÷</text>
+  </g>
+</svg>

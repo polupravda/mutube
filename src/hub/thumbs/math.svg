@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 400">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#ffc21a"/>
+      <stop offset="1" stop-color="#ff7a1a"/>
+    </linearGradient>
+    <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse">
+      <path d="M40 0H0V40" fill="none" stroke="#fff" stroke-width="2" opacity=".28"/>
+    </pattern>
+  </defs>
+  <rect width="640" height="400" fill="url(#bg)"/>
+  <rect width="640" height="400" fill="url(#grid)"/>
+
+  <!-- Fourier pen: two spinning circles drawing a wave -->
+  <circle cx="190" cy="210" r="95" fill="#fff" fill-opacity=".18" stroke="#fff" stroke-width="7"/>
+  <circle cx="251" cy="137" r="40" fill="none" stroke="#3d1a78" stroke-width="6"/>
+  <path d="M190 210 251 137 289 123" stroke="#3d1a78" stroke-width="7" stroke-linecap="round" fill="none"/>
+  <circle cx="190" cy="210" r="9" fill="#3d1a78"/>
+  <circle cx="251" cy="137" r="8" fill="#3d1a78"/>
+  <path d="M289 123H340" stroke="#fff" stroke-width="5" stroke-dasharray="4 10" stroke-linecap="round"/>
+  <path d="M340 123c40 0 55 157 100 157s60-157 100-157 55 157 100 157" fill="none" stroke="#7b2ff7" stroke-width="12" stroke-linecap="round"/>
+  <circle cx="289" cy="123" r="13" fill="#ff3d7f" stroke="#fff" stroke-width="5"/>
+
+  <!-- symbols -->
+  <g font-family="Georgia, 'Times New Roman', serif" font-weight="700" font-style="italic">
+    <text x="46" y="92" font-size="72" fill="#fff">π</text>
+    <text x="556" y="84" font-size="56" fill="#3d1a78">x²</text>
+    <text x="376" y="378" font-size="60" fill="#fff">√</text>
+    <text x="40" y="372" font-size="60" fill="#3d1a78">∑</text>
+  </g>
+</svg>

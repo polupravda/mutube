@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 400">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#4D48EB"/>
+      <stop offset="1" stop-color="#a26bf2"/>
+    </linearGradient>
+    <linearGradient id="scr" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#ff5d8f"/>
+      <stop offset="1" stop-color="#ff9a3d"/>
+    </linearGradient>
+    <path id="star" d="M0-10 2.35-3.24 9.51-3.09 3.8 1.24 5.88 8.09 0 4-5.88 8.09-3.8 1.24-9.51-3.09-2.35-3.24Z" stroke-linejoin="round"/>
+  </defs>
+  <rect width="640" height="400" fill="url(#bg)"/>
+  <circle cx="575" cy="60" r="130" fill="#fff" opacity=".09"/>
+  <circle cx="50" cy="370" r="150" fill="#fff" opacity=".09"/>
+
+  <!-- film strip -->
+  <g transform="rotate(12 120 120)" opacity=".9">
+    <rect x="40" y="90" width="170" height="64" rx="10" fill="#1f2a52"/>
+    <g fill="#fff">
+      <rect x="52" y="97" width="14" height="9" rx="2"/><rect x="80" y="97" width="14" height="9" rx="2"/>
+      <rect x="108" y="97" width="14" height="9" rx="2"/><rect x="136" y="97" width="14" height="9" rx="2"/>
+      <rect x="164" y="97" width="14" height="9" rx="2"/><rect x="192" y="97" width="10" height="9" rx="2"/>
+      <rect x="52" y="138" width="14" height="9" rx="2"/><rect x="80" y="138" width="14" height="9" rx="2"/>
+      <rect x="108" y="138" width="14" height="9" rx="2"/><rect x="136" y="138" width="14" height="9" rx="2"/>
+      <rect x="164" y="138" width="14" height="9" rx="2"/><rect x="192" y="138" width="10" height="9" rx="2"/>
+    </g>
+  </g>
+
+  <!-- TV -->
+  <g transform="rotate(-4 330 220)">
+    <path d="M300 112 268 62M362 112 394 62" stroke="#fff" stroke-width="10" stroke-linecap="round"/>
+    <circle cx="266" cy="58" r="14" fill="#E6D224"/>
+    <circle cx="396" cy="58" r="14" fill="#69B126"/>
+    <rect x="180" y="108" width="300" height="214" rx="38" fill="#fff"/>
+    <rect x="202" y="130" width="256" height="170" rx="24" fill="url(#scr)"/>
+    <path d="M308 176v78l66-39z" fill="#fff" stroke="#fff" stroke-width="16" stroke-linejoin="round"/>
+    <rect x="250" y="322" width="18" height="28" rx="6" fill="#fff"/>
+    <rect x="392" y="322" width="18" height="28" rx="6" fill="#fff"/>
+  </g>
+
+  <!-- sparkles -->
+  <use href="#star" transform="translate(545 175) scale(3.4)" fill="#E6D224" stroke="#E6D224" stroke-width="2"/>
+  <use href="#star" transform="translate(585 290) scale(2)" fill="#fff" stroke="#fff" stroke-width="2"/>
+  <use href="#star" transform="translate(110 280) scale(2.6)" fill="#84cf3a" stroke="#84cf3a" stroke-width="2"/>
+  <circle cx="500" cy="345" r="10" fill="#ff5d8f"/>
+  <circle cx="160" cy="355" r="7" fill="#E6D224"/>
+  <circle cx="470" cy="70" r="8" fill="#fff"/>
+</svg>

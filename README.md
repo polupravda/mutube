@@ -10,6 +10,12 @@ YouTube.
 - **Kid mode** (default): a big, tappable grid of collections → videos → a
   locked-down player with only Back / Previous / Next.
 
+The site's front page ([`index.html`](index.html)) is a **kids' home page**: big
+colorful tiles linking to Mutube and the other kids' apps (Khan Academy, Atomic
+Playground, Neuro Playground, Math Demos), each opening in a new tab. The Mutube
+app itself lives at **`/app/`** ([`app/index.html`](app/index.html)). To add or
+change a tile, edit `index.html`; tile art is in [`src/hub/thumbs/`](src/hub/thumbs/).
+
 Built with React + TypeScript + Vite. The library is a **portable JSON document**
 (schema in [`schema/mutube.schema.json`](schema/mutube.schema.json)): for testing
 it's read/written via a small Vite dev endpoint, and it can be backed by an
@@ -36,7 +42,7 @@ title, thumbnail, and duration — 1 quota unit per add; free quota is 10,000/da
 ```bash
 cp .env.example .env       # then paste your key into VITE_YOUTUBE_API_KEY=
 npm install
-npm run dev                # open the printed http://localhost:5173
+npm run dev                # home page at http://localhost:5173/, Mutube at /app/
 ```
 
 Build for deployment:
@@ -130,7 +136,8 @@ that builds the app and publishes `dist/` to Pages on every push to `main`.
 
 1. **Settings → Pages → Build and deployment → Source: GitHub Actions** (done).
 2. Push to `main` (or run the workflow from the **Actions** tab). It builds and
-   deploys; the live URL is `https://<user>.github.io/<repo>/`.
+   deploys; the live URL is `https://<user>.github.io/<repo>/` (home page) and
+   the video app is at `https://<user>.github.io/<repo>/app/`.
 3. *(Optional)* to enable the parent "Add video" lookup on the live site, add a
    repo secret **`VITE_YOUTUBE_API_KEY`** (Settings → Secrets and variables →
    Actions) and restrict that key to your Pages URL (see §1). Kids watching
@@ -174,7 +181,10 @@ your device's kiosk feature:
 ## Project layout
 
 ```
+index.html                  # kids' home page (app tiles)
+app/index.html              # the Mutube app page
 src/
+  hub/                      # home page styles + tile thumbnails (SVG)
   api/youtube.ts            # parse video IDs, fetch metadata, format durations
   api/ytEmbed.ts            # nocookie embed URL + postMessage player controller
   storage/                  # StorageAdapter + FileStorageAdapter, remoteSource, legacyMigration

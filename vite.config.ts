@@ -65,7 +65,7 @@ function localDataFile(fileName = 'mutube-library.json'): PluginOption {
 }
 
 /**
- * Ship the committed library into the build output so a static host (GitHub
+ * Ship the committed library into the build output (next to the app page) so a static host (GitHub
  * Pages) has data: FileStorageAdapter loads `<base>/mutube-library.json` when
  * the dev endpoint isn't available. Update the library by committing a new
  * mutube-library.json — the deploy workflow rebuilds and republishes it.
@@ -76,9 +76,11 @@ function copyLibrary(fileName = 'mutube-library.json'): PluginOption {
     apply: 'build',
     async closeBundle() {
       try {
+        // Next to the Mutube app page (dist/app/), since the app fetches it
+        // relative to its own URL.
         await copyFile(
           path.resolve(process.cwd(), fileName),
-          path.resolve(process.cwd(), 'dist', fileName),
+          path.resolve(process.cwd(), 'dist', 'app', fileName),
         )
       } catch {
         // Library not present — skip (app falls back to an empty library).
@@ -88,7 +90,17 @@ function copyLibrary(fileName = 'mutube-library.json'): PluginOption {
 }
 
 // Use a relative base so the built app also works on GitHub Pages / static hosts.
+// Two pages: index.html is the kids' home page (app tiles), app/index.html is
+// the Mutube video app itself.
 export default defineConfig({
   base: './',
   plugins: [react(), localDataFile(), copyLibrary()],
+  build: {
+    rollupOptions: {
+      input: {
+        home: path.resolve(process.cwd(), 'index.html'),
+        app: path.resolve(process.cwd(), 'app/index.html'),
+      },
+    },
+  },
 })

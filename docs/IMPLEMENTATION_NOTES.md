@@ -536,6 +536,37 @@ from `www.youtube.com/embed`.
 
 ---
 
+## 16. Kids' home page in front of Mutube
+
+- **Ask:** turn the Mutube page into a home page linking to several kids' apps
+  (Mutube, Khan Academy, Atomic Playground, Neuro Playground, Math Demos), all
+  opening in a new tab, with big colorful thumbnails.
+- **Decision:** a Vite multi-page build. [`index.html`](../index.html) is now the
+  home page — plain HTML + [`src/hub/hub.css`](../src/hub/hub.css), no React, so
+  it loads instantly. The Mutube app moved to [`app/index.html`](../app/index.html),
+  so its live URL is now `…/mutube/app/`. Both pages are listed in
+  `build.rollupOptions.input` in [`vite.config.ts`](../vite.config.ts).
+- The app fetches `mutube-library.json` relative to its own page, so the build
+  now copies it to `dist/app/` instead of `dist/`. Local storage is per origin,
+  so PIN, settings and limits carry over to the new path.
+- Thumbnails are hand-drawn SVGs in [`src/hub/thumbs/`](../src/hub/thumbs/), one
+  per app (16:10). They're original illustrations, not the apps' logos, which
+  also keeps the Khan Academy tile clear of their trademark. Vite inlines them
+  into the built page.
+- No headline, only the logo, with tight spacing around it. On tablets and up the
+  page width is capped by the window height (`dvh` in `hub.css`) so all five
+  tiles fit on screen without scrolling: 3 + 2 (centered) on desktop, 2-2-1 on
+  tablets. Phones still scroll (one tile per row).
+- The home page has its own favicon, [`public/home-favicon.svg`](../public/home-favicon.svg)
+  (four colored app tiles), so its tab is easy to tell apart from the Mutube
+  app's (`public/favicon.svg`, unchanged).
+- Every tile is an `<a target="_blank">` (`rel="noopener"`; Khan also gets
+  `noreferrer`).
+- **Trade-off:** old bookmarks or home-screen shortcuts to `…/mutube/` now land
+  on the home page instead of the video app; Mutube is one tap away from there.
+
+---
+
 ## Conventions for this doc
 
 - One section per feature/decision; newest at the bottom.
