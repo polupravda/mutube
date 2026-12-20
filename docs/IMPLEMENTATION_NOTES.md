@@ -377,8 +377,7 @@ collections **by id**.
   button. `sessionPause` (forces the *player* to pause) is true only during the
   warning popup and when over. A PIN-free **Stop** ends the timer.
 - **Blacklist config** lives in the library JSON as a top-level `blacklist: string[]`
-  (collection ids) — [`types.ts`](../src/types.ts), [`schema`](../schema/mutube.schema.json);
-  "JJ and Mikey" is seeded. The per-session *used* flag is `blacklistUsed` in
+  (collection ids) — [`types.ts`](../src/types.ts), [`schema`](../schema/mutube.schema.json). The per-session *used* flag is `blacklistUsed` in
   session state (not the library).
 - **Overlays** ([`SessionOverlays.tsx`](../src/components/kid/SessionOverlays.tsx)):
   `SessionWarningPopup` (pink, "5 minutes left", 3s) is rendered **globally in the
