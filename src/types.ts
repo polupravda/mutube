@@ -28,6 +28,12 @@ export type SubCollection = {
   name: string
   /** Ordered list of video IDs in this sub-list. */
   videoIds: string[]
+  /**
+   * Parked for now (e.g. its videos are region-blocked): kids see the tile
+   * greyed out with a "Coming soon" label, it can't be opened, and its videos
+   * stay out of the start-page feed. Remove the flag to switch it back on.
+   */
+  comingSoon?: boolean
 }
 
 export type Collection = {

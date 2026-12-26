@@ -77,7 +77,8 @@
       "properties": {
         "id": { "type": "string" },
         "name": { "type": "string" },
-        "videoIds": { "type": "array", "items": { "type": "string" } }
+        "videoIds": { "type": "array", "items": { "type": "string" } },
+        "comingSoon": { "type": "boolean", "description": "Parked: shown greyed out with a 'Coming soon' label, can't be opened, kept out of the feed." }
       }
     },
     "settings": {

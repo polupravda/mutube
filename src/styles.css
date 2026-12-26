@@ -135,6 +135,12 @@ img.header-logo, .header-logo img {
 .sublist-tile .tile-cover { width: 100%; border-radius: 0; }
 .sublist-tile .tile-name { padding: 10px 12px 0; }
 .sublist-tile .tile-count { margin: 6px 12px 12px; }
+/* Parked sub-list ("Coming soon"): greyed, not clickable, no hover lift. */
+.sublist-tile.coming-soon:disabled { opacity: 1; cursor: default; }
+.sublist-tile.coming-soon:hover, .sublist-tile.coming-soon:active { transform: none; border-color: transparent; }
+.sublist-tile.coming-soon .tile-cover img { filter: grayscale(1); opacity: 0.55; }
+.sublist-tile.coming-soon .tile-name { color: var(--muted); }
+.sublist-tile.coming-soon .tile-count { color: var(--muted); background: rgba(112,122,163,0.14); }
 
 .card-grid {
   display: grid;

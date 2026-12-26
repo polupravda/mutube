@@ -47,12 +47,20 @@ export function HomeView({
   const subsOf = (c: Collection): SubCollection[] =>
     c.subCollections?.length ? c.subCollections : [{ id: c.id, name: c.name, videoIds: c.videoIds }]
 
+  // "Coming soon" sub-lists stay visible (greyed out) even though nothing in them
+  // can be played yet; their cover falls back to any video record they hold.
   const sections = collections
     .map((c) => ({
       collection: c,
       subs: subsOf(c)
-        .map((s) => ({ sub: s, vids: playable(s.videoIds) }))
-        .filter((s) => s.vids.length > 0),
+        .map((s) => ({
+          sub: s,
+          vids: s.comingSoon ? [] : playable(s.videoIds),
+          cover: s.comingSoon
+            ? s.videoIds.map(videoById).find(Boolean)?.thumbnailUrl
+            : undefined,
+        }))
+        .filter((s) => s.vids.length > 0 || (s.sub.comingSoon && s.cover)),
     }))
     .filter((sec) => sec.subs.length > 0)
 
@@ -91,19 +99,29 @@ export function HomeView({
                 {c.name}
               </h2>
               <div className="card-grid">
-                {subs.map(({ sub, vids }) => (
-                  <button
-                    key={sub.id}
-                    className="big-card sublist-tile"
-                    onClick={() => onPickSub(c.id, hasRealSubs ? sub.id : null)}
-                  >
-                    <span className="tile-cover">
-                      <img src={vids[0].thumbnailUrl} alt="" />
-                    </span>
-                    <span className="tile-name">{sub.name}</span>
-                    <span className="tile-count">{vids.length} video{vids.length === 1 ? '' : 's'}</span>
-                  </button>
-                ))}
+                {subs.map(({ sub, vids, cover }) =>
+                  sub.comingSoon ? (
+                    <button key={sub.id} className="big-card sublist-tile coming-soon" disabled aria-disabled="true">
+                      <span className="tile-cover">
+                        <img src={cover} alt="" />
+                      </span>
+                      <span className="tile-name">{sub.name}</span>
+                      <span className="tile-count">Coming soon</span>
+                    </button>
+                  ) : (
+                    <button
+                      key={sub.id}
+                      className="big-card sublist-tile"
+                      onClick={() => onPickSub(c.id, hasRealSubs ? sub.id : null)}
+                    >
+                      <span className="tile-cover">
+                        <img src={vids[0].thumbnailUrl} alt="" />
+                      </span>
+                      <span className="tile-name">{sub.name}</span>
+                      <span className="tile-count">{vids.length} video{vids.length === 1 ? '' : 's'}</span>
+                    </button>
+                  ),
+                )}
               </div>
               {locked && <div className="blacklist-banner">1 video only</div>}
             </section>

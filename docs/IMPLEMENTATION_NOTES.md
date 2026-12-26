@@ -566,6 +566,26 @@ from `www.youtube.com/embed`.
 
 ---
 
+## 17. "Coming soon" sub-lists (region-blocked videos)
+
+- **Ask:** most LEGO Ninjago episodes are region-blocked where the family
+  watches; park those seasons as inactive and label them "Coming soon" until a
+  workaround is found.
+- **Decision:** an optional `comingSoon: true` on a sub-list
+  ([types.ts](../src/types.ts), [schema](../schema/mutube.schema.json)). The
+  kid home page still shows the tile, greyed out with a "Coming soon" pill, as
+  a disabled button ([HomeView.tsx](../src/components/kid/HomeView.tsx)); its
+  videos are left out of the start-page feed
+  ([KidApp.tsx](../src/components/kid/KidApp.tsx)). The videos keep
+  `embeddable: true`, so deleting the flag switches the season back on with
+  nothing else to undo.
+- A sub-list that is only partly blocked stays active instead: its blocked
+  videos get `embeddable: false`, which hides them like any other unplayable
+  video (Ninjago "Dragons Rising · Season 3": 7 of 20 playable).
+- There is no parent-area toggle yet; the flag is set in `mutube-library.json`.
+
+---
+
 ## Conventions for this doc
 
 - One section per feature/decision; newest at the bottom.

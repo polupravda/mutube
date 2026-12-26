@@ -6,7 +6,28 @@
       "name": "LEGO Ninjago",
       "emoji": "🥷",
       "videoIds": [
+        "caQEkGE7w4Y",
+        "_fO91rJ5_XE",
+        "ukfZWxyfquA",
+        "E9u_ViQlSSY",
+        "167M9Fx_kG0",
+        "Oqd8QIFR9p4",
+        "IK8sqgMq47w",
         "UQWtjr4IKI8",
+        "DdZ0vqU8ztA",
+        "QyoTmJhAXCY",
+        "66je2kbH1kQ",
+        "BDMnQKNSTfw",
+        "Unja62QG3gA",
+        "JHtwXLsiYx0",
+        "YHeXhEzOTOc",
+        "hm22uZH8H4o",
+        "jIQKD6Gxzcc",
+        "BAGSvHGFZ2s",
+        "kmdU8JbxF2g",
+        "lwroSNkR5-g",
+        "4aZ4KWLSjnY",
+        "Aluj87X64pM",
         "jmPB3-shhx4",
         "oqdi0gUF2Fk",
         "JSRdWFjYsfg",
@@ -202,15 +223,42 @@
       ],
       "subCollections": [
         {
-          "id": "aac1e566-fe0d-454a-bff9-512518044459:specials",
-          "name": "Specials",
+          "id": "aac1e566-fe0d-454a-bff9-512518044459:masters-of-spinjitzu",
+          "name": "Masters of Spinjitzu",
           "videoIds": [
-            "UQWtjr4IKI8"
+            "caQEkGE7w4Y",
+            "_fO91rJ5_XE",
+            "ukfZWxyfquA",
+            "E9u_ViQlSSY",
+            "167M9Fx_kG0",
+            "Oqd8QIFR9p4",
+            "IK8sqgMq47w",
+            "UQWtjr4IKI8",
+            "DdZ0vqU8ztA",
+            "QyoTmJhAXCY",
+            "66je2kbH1kQ",
+            "BDMnQKNSTfw"
           ]
         },
         {
-          "id": "aac1e566-fe0d-454a-bff9-512518044459:season-1",
-          "name": "Season 1",
+          "id": "aac1e566-fe0d-454a-bff9-512518044459:ninjago-decoded",
+          "name": "Ninjago Decoded",
+          "videoIds": [
+            "Unja62QG3gA",
+            "JHtwXLsiYx0",
+            "YHeXhEzOTOc",
+            "hm22uZH8H4o",
+            "jIQKD6Gxzcc",
+            "BAGSvHGFZ2s",
+            "kmdU8JbxF2g",
+            "lwroSNkR5-g",
+            "4aZ4KWLSjnY",
+            "Aluj87X64pM"
+          ]
+        },
+        {
+          "id": "aac1e566-fe0d-454a-bff9-512518044459:ninjago-2019-season-1",
+          "name": "Ninjago (2019) · Season 1",
           "videoIds": [
             "jmPB3-shhx4",
             "oqdi0gUF2Fk",
@@ -242,11 +290,12 @@
             "boFBtOn9bwY",
             "eU-YOkuXvxE",
             "3LW5Ia2bQiw"
-          ]
+          ],
+          "comingSoon": true
         },
         {
-          "id": "aac1e566-fe0d-454a-bff9-512518044459:season-2",
-          "name": "Season 2",
+          "id": "aac1e566-fe0d-454a-bff9-512518044459:ninjago-2019-season-2",
+          "name": "Ninjago (2019) · Season 2",
           "videoIds": [
             "PdbX1At5Ouk",
             "89HJk-ZK-IQ",
@@ -280,11 +329,12 @@
             "xzicTJl1IZ8",
             "jv-81huHXN4",
             "A2qdq41byrg"
-          ]
+          ],
+          "comingSoon": true
         },
         {
-          "id": "aac1e566-fe0d-454a-bff9-512518044459:season-3",
-          "name": "Season 3",
+          "id": "aac1e566-fe0d-454a-bff9-512518044459:ninjago-2019-season-3",
+          "name": "Ninjago (2019) · Season 3",
           "videoIds": [
             "1drmdcuqdw8",
             "WHLWXZTOwxw",
@@ -306,11 +356,12 @@
             "BPOdRBzjXZk",
             "eKC3wUmXt3M",
             "ZkGkYB24DNI"
-          ]
+          ],
+          "comingSoon": true
         },
         {
-          "id": "aac1e566-fe0d-454a-bff9-512518044459:season-4",
-          "name": "Season 4",
+          "id": "aac1e566-fe0d-454a-bff9-512518044459:ninjago-2019-season-4",
+          "name": "Ninjago (2019) · Season 4",
           "videoIds": [
             "WcfjQROJyEc",
             "-3A0H64ID7I",
@@ -342,7 +393,8 @@
             "q4Fk5Nkxrr8",
             "1eATduUM44E",
             "GvnzTBeIxcI"
-          ]
+          ],
+          "comingSoon": true
         },
         {
           "id": "aac1e566-fe0d-454a-bff9-512518044459:dragons-rising-season-1",
@@ -368,7 +420,8 @@
             "Fid0L7Lb7Rk",
             "GDKGRvUofCQ",
             "dR-bHQ5g9H0"
-          ]
+          ],
+          "comingSoon": true
         },
         {
           "id": "aac1e566-fe0d-454a-bff9-512518044459:dragons-rising-season-2",
@@ -446,7 +499,8 @@
             "iPwXRMCUeL0",
             "_sOlKkC8z7E",
             "gptgCbnIMWI"
-          ]
+          ],
+          "comingSoon": true
         }
       ]
     },
@@ -61524,7 +61578,7 @@
       "channelTitle": "LEGO",
       "thumbnailUrl": "https://i.ytimg.com/vi/YJHQKgb6Uxs/mqdefault.jpg",
       "durationSeconds": 1320,
-      "embeddable": true,
+      "embeddable": false,
       "addedAt": "2026-12-26T13:29:06.896Z",
       "alias": "S3 E3 · The Spectral Lands"
     },
@@ -61534,7 +61588,7 @@
       "channelTitle": "LEGO",
       "thumbnailUrl": "https://i.ytimg.com/vi/25OjMmQRoo8/mqdefault.jpg",
       "durationSeconds": 1320,
-      "embeddable": true,
+      "embeddable": false,
       "addedAt": "2026-12-26T13:29:06.896Z",
       "alias": "S3 E6 · Summoning Help!"
     },
@@ -61544,7 +61598,7 @@
       "channelTitle": "LEGO",
       "thumbnailUrl": "https://i.ytimg.com/vi/-O3I7NSmMN4/mqdefault.jpg",
       "durationSeconds": 1320,
-      "embeddable": true,
+      "embeddable": false,
       "addedAt": "2026-12-26T13:29:06.896Z",
       "alias": "S3 E8 · Battle For Prismatic Blades!"
     },
@@ -61554,7 +61608,7 @@
       "channelTitle": "LEGO",
       "thumbnailUrl": "https://i.ytimg.com/vi/a_PBD6DDpJY/mqdefault.jpg",
       "durationSeconds": 1320,
-      "embeddable": true,
+      "embeddable": false,
       "addedAt": "2026-12-26T13:29:06.896Z",
       "alias": "S3 E9 · Chaos Unchained!"
     },
@@ -61564,7 +61618,7 @@
       "channelTitle": "LEGO",
       "thumbnailUrl": "https://i.ytimg.com/vi/928AWW0j8Ic/mqdefault.jpg",
       "durationSeconds": 1320,
-      "embeddable": true,
+      "embeddable": false,
       "addedAt": "2026-12-26T13:29:06.896Z",
       "alias": "S3 E11 · The Hollow Ones"
     },
@@ -61574,7 +61628,7 @@
       "channelTitle": "LEGO",
       "thumbnailUrl": "https://i.ytimg.com/vi/PVKmMByOMEc/mqdefault.jpg",
       "durationSeconds": 1320,
-      "embeddable": true,
+      "embeddable": false,
       "addedAt": "2026-12-26T13:29:06.896Z",
       "alias": "S3 E12 · Mysterium Under Attack!"
     },
@@ -61584,7 +61638,7 @@
       "channelTitle": "LEGO",
       "thumbnailUrl": "https://i.ytimg.com/vi/yNuxSt0M73E/mqdefault.jpg",
       "durationSeconds": 1320,
-      "embeddable": true,
+      "embeddable": false,
       "addedAt": "2026-12-26T13:29:06.896Z",
       "alias": "S3 E14 · Who Stole Their Souls…?!"
     },
@@ -61594,7 +61648,7 @@
       "channelTitle": "LEGO",
       "thumbnailUrl": "https://i.ytimg.com/vi/KjthTdjSuRE/mqdefault.jpg",
       "durationSeconds": 1320,
-      "embeddable": true,
+      "embeddable": false,
       "addedAt": "2026-12-26T13:29:06.896Z",
       "alias": "S3 E15 · The Screaming Earth"
     },
@@ -61604,7 +61658,7 @@
       "channelTitle": "LEGO",
       "thumbnailUrl": "https://i.ytimg.com/vi/TQDVrk_BtGI/mqdefault.jpg",
       "durationSeconds": 1320,
-      "embeddable": true,
+      "embeddable": false,
       "addedAt": "2026-12-26T13:29:06.896Z",
       "alias": "S3 E16 · Escape the Land of Lee"
     },
@@ -61614,7 +61668,7 @@
       "channelTitle": "LEGO",
       "thumbnailUrl": "https://i.ytimg.com/vi/J6pItY2f-dg/mqdefault.jpg",
       "durationSeconds": 1320,
-      "embeddable": true,
+      "embeddable": false,
       "addedAt": "2026-12-26T13:29:06.896Z",
       "alias": "S3 E17 · BATTLE In Imperium!"
     },
@@ -61624,7 +61678,7 @@
       "channelTitle": "LEGO",
       "thumbnailUrl": "https://i.ytimg.com/vi/Kl-Vuu2lWU0/mqdefault.jpg",
       "durationSeconds": 1320,
-      "embeddable": true,
+      "embeddable": false,
       "addedAt": "2026-12-26T13:29:06.896Z",
       "alias": "S3 E18 · The Arc Dragon of Focus Awakens"
     },
@@ -61634,7 +61688,7 @@
       "channelTitle": "LEGO",
       "thumbnailUrl": "https://i.ytimg.com/vi/OeiXrJFFcs8/mqdefault.jpg",
       "durationSeconds": 1320,
-      "embeddable": true,
+      "embeddable": false,
       "addedAt": "2026-12-26T13:29:06.896Z",
       "alias": "S3 E19 · Mysterious Cave of Bells?"
     },
@@ -61644,7 +61698,7 @@
       "channelTitle": "LEGO",
       "thumbnailUrl": "https://i.ytimg.com/vi/VKDj3F0vNhY/mqdefault.jpg",
       "durationSeconds": 1320,
-      "embeddable": true,
+      "embeddable": false,
       "addedAt": "2026-12-26T13:29:06.896Z",
       "alias": "S3 E20 · Chaos Reigns! (Season Finale)"
     },
@@ -61847,6 +61901,216 @@
       "embeddable": true,
       "addedAt": "2026-12-26T13:29:06.896Z",
       "alias": "S4 E20 · Dangerous Connections"
+    },
+    "caQEkGE7w4Y": {
+      "id": "caQEkGE7w4Y",
+      "title": "ORIGINAL PILOT EPISODES! 🌪️️ | Episodes 1-4 | LEGO NINJAGO: Masters of Spinjitzu | LEGO",
+      "channelTitle": "LEGO",
+      "thumbnailUrl": "https://i.ytimg.com/vi/caQEkGE7w4Y/mqdefault.jpg",
+      "durationSeconds": 2640,
+      "embeddable": true,
+      "addedAt": "2026-12-26T13:37:46.027Z",
+      "alias": "Pilot (Episodes 1–4)"
+    },
+    "_fO91rJ5_XE": {
+      "id": "_fO91rJ5_XE",
+      "title": "NINJAGO: Masters of Spinjitzu SEASON 1 COMPILATION! 🔥 | Action Cartoons for Kids | LEGO® NINJAGO® 🥷",
+      "channelTitle": "LEGO",
+      "thumbnailUrl": "https://i.ytimg.com/vi/_fO91rJ5_XE/mqdefault.jpg",
+      "durationSeconds": 17150,
+      "embeddable": true,
+      "addedAt": "2026-12-26T13:37:46.027Z",
+      "alias": "Season 1 (whole season)"
+    },
+    "ukfZWxyfquA": {
+      "id": "ukfZWxyfquA",
+      "title": "NINJAGO: Masters of Spinjitzu SEASON 2 COMPILATION! ⚔️ | Action Cartoons for Kids 🥷 LEGO® NINJAGO®",
+      "channelTitle": "LEGO",
+      "thumbnailUrl": "https://i.ytimg.com/vi/ukfZWxyfquA/mqdefault.jpg",
+      "durationSeconds": 17095,
+      "embeddable": true,
+      "addedAt": "2026-12-26T13:37:46.027Z",
+      "alias": "Season 2 (whole season)"
+    },
+    "E9u_ViQlSSY": {
+      "id": "E9u_ViQlSSY",
+      "title": "NINJAGO: Masters of Spinjitzu SEASON 3 COMPILATION! ⚡️ | Action Cartoons for Kids 🥷 LEGO® NINJAGO®",
+      "channelTitle": "LEGO",
+      "thumbnailUrl": "https://i.ytimg.com/vi/E9u_ViQlSSY/mqdefault.jpg",
+      "durationSeconds": 10561,
+      "embeddable": true,
+      "addedAt": "2026-12-26T13:37:46.027Z",
+      "alias": "Season 3 (whole season)"
+    },
+    "167M9Fx_kG0": {
+      "id": "167M9Fx_kG0",
+      "title": "NINJAGO: Masters of Spinjitzu SEASON 4 COMPILATION 🏹️ | Action Cartoons for Kids 🔥 LEGO® NINJAGO®",
+      "channelTitle": "LEGO",
+      "thumbnailUrl": "https://i.ytimg.com/vi/167M9Fx_kG0/mqdefault.jpg",
+      "durationSeconds": 13200,
+      "embeddable": true,
+      "addedAt": "2026-12-26T13:37:46.027Z",
+      "alias": "Season 4 (whole season)"
+    },
+    "Oqd8QIFR9p4": {
+      "id": "Oqd8QIFR9p4",
+      "title": "NINJAGO: Masters of Spinjitzu SEASON 5 COMPILATION! 🗡️ | Action Cartoons for Kids 🔥 LEGO® NINJAGO®",
+      "channelTitle": "LEGO",
+      "thumbnailUrl": "https://i.ytimg.com/vi/Oqd8QIFR9p4/mqdefault.jpg",
+      "durationSeconds": 13200,
+      "embeddable": true,
+      "addedAt": "2026-12-26T13:37:46.027Z",
+      "alias": "Season 5 (whole season)"
+    },
+    "IK8sqgMq47w": {
+      "id": "IK8sqgMq47w",
+      "title": "NINJAGO: Masters of Spinjitzu SEASON 6 COMPILATION! 🐉| Action Cartoons for Kids 🥷 LEGO NINJAGO",
+      "channelTitle": "LEGO",
+      "thumbnailUrl": "https://i.ytimg.com/vi/IK8sqgMq47w/mqdefault.jpg",
+      "durationSeconds": 13200,
+      "embeddable": true,
+      "addedAt": "2026-12-26T13:37:46.027Z",
+      "alias": "Season 6 (whole season)"
+    },
+    "DdZ0vqU8ztA": {
+      "id": "DdZ0vqU8ztA",
+      "title": "NINJAGO: Masters of Spinjitzu SEASON 7 COMPILATION! 🕰 | Action Cartoons for Kids 🥷 LEGO® NINJAGO®",
+      "channelTitle": "LEGO",
+      "thumbnailUrl": "https://i.ytimg.com/vi/DdZ0vqU8ztA/mqdefault.jpg",
+      "durationSeconds": 13200,
+      "embeddable": true,
+      "addedAt": "2026-12-26T13:37:46.027Z",
+      "alias": "Season 7 (whole season)"
+    },
+    "QyoTmJhAXCY": {
+      "id": "QyoTmJhAXCY",
+      "title": "NINJAGO: Masters of Spinjitzu SEASON 8 COMPILATION! 🏍️ | Action Cartoons for Kids 🥷 LEGO® NINJAGO®",
+      "channelTitle": "LEGO",
+      "thumbnailUrl": "https://i.ytimg.com/vi/QyoTmJhAXCY/mqdefault.jpg",
+      "durationSeconds": 13200,
+      "embeddable": true,
+      "addedAt": "2026-12-26T13:37:46.027Z",
+      "alias": "Season 8 (whole season)"
+    },
+    "66je2kbH1kQ": {
+      "id": "66je2kbH1kQ",
+      "title": "NINJAGO: Masters of Spinjitzu SEASON 9 COMPILATION! ☀️ | Action Cartoons for Kids 🥷 LEGO® NINJAGO®",
+      "channelTitle": "LEGO",
+      "thumbnailUrl": "https://i.ytimg.com/vi/66je2kbH1kQ/mqdefault.jpg",
+      "durationSeconds": 13200,
+      "embeddable": true,
+      "addedAt": "2026-12-26T13:37:46.027Z",
+      "alias": "Season 9 (whole season)"
+    },
+    "BDMnQKNSTfw": {
+      "id": "BDMnQKNSTfw",
+      "title": "NINJAGO: Masters of Spinjitzu SEASON 10 COMPILATION! ⚡️ | Action Cartoons for Kids 🥷 LEGO® NINJAGO®",
+      "channelTitle": "LEGO",
+      "thumbnailUrl": "https://i.ytimg.com/vi/BDMnQKNSTfw/mqdefault.jpg",
+      "durationSeconds": 5280,
+      "embeddable": true,
+      "addedAt": "2026-12-26T13:37:46.027Z",
+      "alias": "Season 10 (whole season)"
+    },
+    "Unja62QG3gA": {
+      "id": "Unja62QG3gA",
+      "title": "LEGO Ninjago Decoded Episode 1 - Legacy",
+      "channelTitle": "LEGO",
+      "thumbnailUrl": "https://i.ytimg.com/vi/Unja62QG3gA/mqdefault.jpg",
+      "durationSeconds": 660,
+      "embeddable": true,
+      "addedAt": "2026-12-26T13:37:46.027Z",
+      "alias": "Decoded 1 · Legacy"
+    },
+    "JHtwXLsiYx0": {
+      "id": "JHtwXLsiYx0",
+      "title": "LEGO Ninjago Decoded Episode 2 - Vehicles and Mechs",
+      "channelTitle": "LEGO",
+      "thumbnailUrl": "https://i.ytimg.com/vi/JHtwXLsiYx0/mqdefault.jpg",
+      "durationSeconds": 660,
+      "embeddable": true,
+      "addedAt": "2026-12-26T13:37:46.027Z",
+      "alias": "Decoded 2 · Vehicles and Mechs"
+    },
+    "YHeXhEzOTOc": {
+      "id": "YHeXhEzOTOc",
+      "title": "LEGO Ninjago Decoded Episode 3 - Legendary Places",
+      "channelTitle": "LEGO",
+      "thumbnailUrl": "https://i.ytimg.com/vi/YHeXhEzOTOc/mqdefault.jpg",
+      "durationSeconds": 660,
+      "embeddable": true,
+      "addedAt": "2026-12-26T13:37:46.027Z",
+      "alias": "Decoded 3 · Legendary Places"
+    },
+    "hm22uZH8H4o": {
+      "id": "hm22uZH8H4o",
+      "title": "LEGO Ninjago Decoded Episode 4 - Ninjago’s Most Wanted",
+      "channelTitle": "LEGO",
+      "thumbnailUrl": "https://i.ytimg.com/vi/hm22uZH8H4o/mqdefault.jpg",
+      "durationSeconds": 660,
+      "embeddable": true,
+      "addedAt": "2026-12-26T13:37:46.027Z",
+      "alias": "Decoded 4 · Ninjago’s Most Wanted"
+    },
+    "jIQKD6Gxzcc": {
+      "id": "jIQKD6Gxzcc",
+      "title": "LEGO Ninjago Decoded Episode 5 - The Digiverse and Beyond",
+      "channelTitle": "LEGO",
+      "thumbnailUrl": "https://i.ytimg.com/vi/jIQKD6Gxzcc/mqdefault.jpg",
+      "durationSeconds": 660,
+      "embeddable": true,
+      "addedAt": "2026-12-26T13:37:46.027Z",
+      "alias": "Decoded 5 · The Digiverse and Beyond"
+    },
+    "BAGSvHGFZ2s": {
+      "id": "BAGSvHGFZ2s",
+      "title": "LEGO Ninjago Decoded Episode 6 - The Elemental Masters",
+      "channelTitle": "LEGO",
+      "thumbnailUrl": "https://i.ytimg.com/vi/BAGSvHGFZ2s/mqdefault.jpg",
+      "durationSeconds": 660,
+      "embeddable": true,
+      "addedAt": "2026-12-26T13:37:46.027Z",
+      "alias": "Decoded 6 · The Elemental Masters"
+    },
+    "kmdU8JbxF2g": {
+      "id": "kmdU8JbxF2g",
+      "title": "LEGO Ninjago Decoded Episode 7 - Beasts and Dragons",
+      "channelTitle": "LEGO",
+      "thumbnailUrl": "https://i.ytimg.com/vi/kmdU8JbxF2g/mqdefault.jpg",
+      "durationSeconds": 660,
+      "embeddable": true,
+      "addedAt": "2026-12-26T13:37:46.027Z",
+      "alias": "Decoded 7 · Beasts and Dragons"
+    },
+    "lwroSNkR5-g": {
+      "id": "lwroSNkR5-g",
+      "title": "LEGO Ninjago Decoded Episode 8 - Rise of Garmadon",
+      "channelTitle": "LEGO",
+      "thumbnailUrl": "https://i.ytimg.com/vi/lwroSNkR5-g/mqdefault.jpg",
+      "durationSeconds": 660,
+      "embeddable": true,
+      "addedAt": "2026-12-26T13:37:46.027Z",
+      "alias": "Decoded 8 · Rise of Garmadon"
+    },
+    "4aZ4KWLSjnY": {
+      "id": "4aZ4KWLSjnY",
+      "title": "LEGO Ninjago Decoded Episode 9 - Prophecy of the Green Ninja",
+      "channelTitle": "LEGO",
+      "thumbnailUrl": "https://i.ytimg.com/vi/4aZ4KWLSjnY/mqdefault.jpg",
+      "durationSeconds": 660,
+      "embeddable": true,
+      "addedAt": "2026-12-26T13:37:46.027Z",
+      "alias": "Decoded 9 · Prophecy of the Green Ninja"
+    },
+    "Aluj87X64pM": {
+      "id": "Aluj87X64pM",
+      "title": "LEGO Ninjago Decoded Episode 10 - Greatest Battles",
+      "channelTitle": "LEGO",
+      "thumbnailUrl": "https://i.ytimg.com/vi/Aluj87X64pM/mqdefault.jpg",
+      "durationSeconds": 660,
+      "embeddable": true,
+      "addedAt": "2026-12-26T13:37:46.027Z",
+      "alias": "Decoded 10 · Greatest Battles"
     }
   },
   "videoOrder": [
@@ -66886,7 +67150,28 @@
     "mFenTx-zR34",
     "iPwXRMCUeL0",
     "_sOlKkC8z7E",
-    "gptgCbnIMWI"
+    "gptgCbnIMWI",
+    "caQEkGE7w4Y",
+    "_fO91rJ5_XE",
+    "ukfZWxyfquA",
+    "E9u_ViQlSSY",
+    "167M9Fx_kG0",
+    "Oqd8QIFR9p4",
+    "IK8sqgMq47w",
+    "DdZ0vqU8ztA",
+    "QyoTmJhAXCY",
+    "66je2kbH1kQ",
+    "BDMnQKNSTfw",
+    "Unja62QG3gA",
+    "JHtwXLsiYx0",
+    "YHeXhEzOTOc",
+    "hm22uZH8H4o",
+    "jIQKD6Gxzcc",
+    "BAGSvHGFZ2s",
+    "kmdU8JbxF2g",
+    "lwroSNkR5-g",
+    "4aZ4KWLSjnY",
+    "Aluj87X64pM"
   ],
   "blacklist": [],
   "settings": {}

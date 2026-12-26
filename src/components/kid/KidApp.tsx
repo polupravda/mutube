@@ -36,7 +36,9 @@ function buildFeed(data: AppData, blacklist: string[], cap = 120): FeedItem[] {
   for (const c of data.collections) {
     if (blacklist.includes(c.id)) continue
     const lists = c.subCollections?.length
-      ? c.subCollections.map((s) => ({ title: `${c.name} · ${s.name}`, ids: emb(s.videoIds) }))
+      ? c.subCollections
+          .filter((s) => !s.comingSoon)
+          .map((s) => ({ title: `${c.name} · ${s.name}`, ids: emb(s.videoIds) }))
       : [{ title: c.name, ids: emb(c.videoIds) }]
     const entries: FeedItem[] = []
     for (const l of lists) {
