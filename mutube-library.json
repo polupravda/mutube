@@ -2,6 +2,91 @@
   "version": 1,
   "collections": [
     {
+      "id": "aac1e566-fe0d-454a-bff9-512518044459",
+      "name": "LEGO Ninjago",
+      "emoji": "🥷",
+      "videoIds": [
+        "UQWtjr4IKI8",
+        "NfAsw0Hc47g",
+        "OwyrgJTvT64",
+        "NkPurwGQV1w",
+        "S0PA7VPv8uY",
+        "GXw_RNZzRoY",
+        "pSh1OyT9J6U",
+        "Z0yR08aEGM0",
+        "G0vi-UKK-8E",
+        "128l2peM5Cc",
+        "usHWmk6sJ6U",
+        "oLJYvxP210w",
+        "lovbVzj3-Es",
+        "FJZ8fuCqB98",
+        "xGAI6jmCV48",
+        "MMTqzaVrxyw",
+        "I4YeZ4uzqUM",
+        "M4-I2gr_ReU",
+        "qwgNSpnbHzM",
+        "o_EOP7URby8",
+        "lmQOzjeMB2A",
+        "G9PisLmxZQQ",
+        "no6_j6Qd2Jw",
+        "XhsXEObaQQk",
+        "F1eOEvRIqTs",
+        "Y_kwzJbWo-Y",
+        "z_8V38A2p3Y",
+        "mVWOOZ8a4Ss",
+        "csjo-Vq8eQU"
+      ],
+      "subCollections": [
+        {
+          "id": "aac1e566-fe0d-454a-bff9-512518044459:masters-of-spinjitzu",
+          "name": "Masters of Spinjitzu",
+          "videoIds": [
+            "UQWtjr4IKI8",
+            "NfAsw0Hc47g"
+          ]
+        },
+        {
+          "id": "aac1e566-fe0d-454a-bff9-512518044459:dragons-rising-season-2",
+          "name": "Dragons Rising · Season 2",
+          "videoIds": [
+            "OwyrgJTvT64",
+            "NkPurwGQV1w",
+            "S0PA7VPv8uY",
+            "GXw_RNZzRoY",
+            "pSh1OyT9J6U",
+            "Z0yR08aEGM0",
+            "G0vi-UKK-8E",
+            "128l2peM5Cc",
+            "usHWmk6sJ6U",
+            "oLJYvxP210w",
+            "lovbVzj3-Es",
+            "FJZ8fuCqB98",
+            "xGAI6jmCV48",
+            "MMTqzaVrxyw",
+            "I4YeZ4uzqUM",
+            "M4-I2gr_ReU",
+            "qwgNSpnbHzM",
+            "o_EOP7URby8",
+            "lmQOzjeMB2A",
+            "G9PisLmxZQQ"
+          ]
+        },
+        {
+          "id": "aac1e566-fe0d-454a-bff9-512518044459:dragons-rising-season-3",
+          "name": "Dragons Rising · Season 3",
+          "videoIds": [
+            "no6_j6Qd2Jw",
+            "XhsXEObaQQk",
+            "F1eOEvRIqTs",
+            "Y_kwzJbWo-Y",
+            "z_8V38A2p3Y",
+            "mVWOOZ8a4Ss",
+            "csjo-Vq8eQU"
+          ]
+        }
+      ]
+    },
+    {
       "id": "e8ea9b07-e300-4e99-af39-9efe42cf96e7",
       "name": "Ben & Holly",
       "emoji": "🧚",
@@ -59468,6 +59553,296 @@
       "embeddable": true,
       "addedAt": "2026-12-22T15:22:48.716Z",
       "alias": "Trip to the Seaside"
+    },
+    "UQWtjr4IKI8": {
+      "id": "UQWtjr4IKI8",
+      "title": "NINJAGO SPECIAL EPISODE! 🥷👻 | Day of the Departed | LEGO NINJAGO: Masters of Spinjitzu | LEGO",
+      "channelTitle": "LEGO",
+      "thumbnailUrl": "https://i.ytimg.com/vi/UQWtjr4IKI8/mqdefault.jpg",
+      "durationSeconds": 2640,
+      "embeddable": true,
+      "addedAt": "2026-12-26T13:24:02.055Z",
+      "alias": "Day of the Departed (Special)"
+    },
+    "NfAsw0Hc47g": {
+      "id": "NfAsw0Hc47g",
+      "title": "LEGO® NINJAGO | Season 4 Episode 16: Darkness Within",
+      "channelTitle": "LEGO",
+      "thumbnailUrl": "https://i.ytimg.com/vi/NfAsw0Hc47g/mqdefault.jpg",
+      "durationSeconds": 660,
+      "embeddable": true,
+      "addedAt": "2026-12-26T13:24:02.055Z",
+      "alias": "S4 E16 · Darkness Within"
+    },
+    "OwyrgJTvT64": {
+      "id": "OwyrgJTvT64",
+      "title": "The Blood Moon | LEGO NINJAGO® Dragons Rising | Season 2 Episode 1",
+      "channelTitle": "LEGO",
+      "thumbnailUrl": "https://i.ytimg.com/vi/OwyrgJTvT64/mqdefault.jpg",
+      "durationSeconds": 1320,
+      "embeddable": true,
+      "addedAt": "2026-12-26T13:24:02.055Z",
+      "alias": "S2 E1 · The Blood Moon"
+    },
+    "NkPurwGQV1w": {
+      "id": "NkPurwGQV1w",
+      "title": "Shattered Dreams | LEGO NINJAGO® Dragons Rising | Season 2 Episode 2",
+      "channelTitle": "LEGO",
+      "thumbnailUrl": "https://i.ytimg.com/vi/NkPurwGQV1w/mqdefault.jpg",
+      "durationSeconds": 1320,
+      "embeddable": true,
+      "addedAt": "2026-12-26T13:24:02.055Z",
+      "alias": "S2 E2 · Shattered Dreams"
+    },
+    "S0PA7VPv8uY": {
+      "id": "S0PA7VPv8uY",
+      "title": "Beyond the Phantasm Cave | LEGO NINJAGO® Dragons Rising | Season 2 | Episode 3",
+      "channelTitle": "LEGO",
+      "thumbnailUrl": "https://i.ytimg.com/vi/S0PA7VPv8uY/mqdefault.jpg",
+      "durationSeconds": 1320,
+      "embeddable": true,
+      "addedAt": "2026-12-26T13:24:02.055Z",
+      "alias": "S2 E3 · Beyond the Phantasm Cave"
+    },
+    "GXw_RNZzRoY": {
+      "id": "GXw_RNZzRoY",
+      "title": "Force from the East | LEGO NINJAGO® Dragons Rising | Season 2 Episode 4",
+      "channelTitle": "LEGO",
+      "thumbnailUrl": "https://i.ytimg.com/vi/GXw_RNZzRoY/mqdefault.jpg",
+      "durationSeconds": 1320,
+      "embeddable": true,
+      "addedAt": "2026-12-26T13:24:02.055Z",
+      "alias": "S2 E4 · Force from the East"
+    },
+    "pSh1OyT9J6U": {
+      "id": "pSh1OyT9J6U",
+      "title": "The Spell at the Waterfall | LEGO NINJAGO® Dragons Rising | Season 2 | Episode 5",
+      "channelTitle": "LEGO",
+      "thumbnailUrl": "https://i.ytimg.com/vi/pSh1OyT9J6U/mqdefault.jpg",
+      "durationSeconds": 1320,
+      "embeddable": true,
+      "addedAt": "2026-12-26T13:24:02.055Z",
+      "alias": "S2 E5 · The Spell at the Waterfall"
+    },
+    "Z0yR08aEGM0": {
+      "id": "Z0yR08aEGM0",
+      "title": "To Mysterium | LEGO NINJAGO® Dragons Rising | Season 2 Episode 6",
+      "channelTitle": "LEGO",
+      "thumbnailUrl": "https://i.ytimg.com/vi/Z0yR08aEGM0/mqdefault.jpg",
+      "durationSeconds": 1320,
+      "embeddable": true,
+      "addedAt": "2026-12-26T13:24:02.055Z",
+      "alias": "S2 E6 · To Mysterium"
+    },
+    "G0vi-UKK-8E": {
+      "id": "G0vi-UKK-8E",
+      "title": "Fugitives from Madness | LEGO NINJAGO® Dragons Rising | Season 2 Episode 7",
+      "channelTitle": "LEGO",
+      "thumbnailUrl": "https://i.ytimg.com/vi/G0vi-UKK-8E/mqdefault.jpg",
+      "durationSeconds": 1320,
+      "embeddable": true,
+      "addedAt": "2026-12-26T13:24:02.055Z",
+      "alias": "S2 E7 · Fugitives from Madness"
+    },
+    "128l2peM5Cc": {
+      "id": "128l2peM5Cc",
+      "title": "Secrets of the Wyldness | LEGO NINJAGO® Dragons Rising | Season 2 Episode 8",
+      "channelTitle": "LEGO",
+      "thumbnailUrl": "https://i.ytimg.com/vi/128l2peM5Cc/mqdefault.jpg",
+      "durationSeconds": 1320,
+      "embeddable": true,
+      "addedAt": "2026-12-26T13:24:02.055Z",
+      "alias": "S2 E8 · Secrets of the Wyldness"
+    },
+    "usHWmk6sJ6U": {
+      "id": "usHWmk6sJ6U",
+      "title": "The Forest of Spirits | LEGO NINJAGO® Dragons Rising | Season 2 Episode 9",
+      "channelTitle": "LEGO",
+      "thumbnailUrl": "https://i.ytimg.com/vi/usHWmk6sJ6U/mqdefault.jpg",
+      "durationSeconds": 1320,
+      "embeddable": true,
+      "addedAt": "2026-12-26T13:24:02.055Z",
+      "alias": "S2 E9 · The Forest of Spirits"
+    },
+    "oLJYvxP210w": {
+      "id": "oLJYvxP210w",
+      "title": "Rising Ninja | LEGO NINJAGO® Dragons Rising | Season 2 Episode 10",
+      "channelTitle": "LEGO",
+      "thumbnailUrl": "https://i.ytimg.com/vi/oLJYvxP210w/mqdefault.jpg",
+      "durationSeconds": 1320,
+      "embeddable": true,
+      "addedAt": "2026-12-26T13:24:02.055Z",
+      "alias": "S2 E10 · Rising Ninja"
+    },
+    "lovbVzj3-Es": {
+      "id": "lovbVzj3-Es",
+      "title": "An Unexpected Discovery... 🐉 | Full episode | LEGO Ninjago: Dragons Rising",
+      "channelTitle": "LEGO",
+      "thumbnailUrl": "https://i.ytimg.com/vi/lovbVzj3-Es/mqdefault.jpg",
+      "durationSeconds": 1320,
+      "embeddable": true,
+      "addedAt": "2026-12-26T13:24:02.055Z",
+      "alias": "S2 E11 · An Unexpected Discovery..."
+    },
+    "FJZ8fuCqB98": {
+      "id": "FJZ8fuCqB98",
+      "title": "\"You are NOT Invited!\" ❌ | Full episode | LEGO Ninjago: Dragons Rising",
+      "channelTitle": "LEGO",
+      "thumbnailUrl": "https://i.ytimg.com/vi/FJZ8fuCqB98/mqdefault.jpg",
+      "durationSeconds": 1320,
+      "embeddable": true,
+      "addedAt": "2026-12-26T13:24:02.055Z",
+      "alias": "S2 E12 · You are NOT Invited!"
+    },
+    "xGAI6jmCV48": {
+      "id": "xGAI6jmCV48",
+      "title": "They Gather For The Feast 🍽️ | Season 2, Episode 13 | Full Episode | LEGO Ninjago®: Dragons Rising",
+      "channelTitle": "LEGO",
+      "thumbnailUrl": "https://i.ytimg.com/vi/xGAI6jmCV48/mqdefault.jpg",
+      "durationSeconds": 1320,
+      "embeddable": true,
+      "addedAt": "2026-12-26T13:24:02.055Z",
+      "alias": "S2 E13 · They Gather For The Feast"
+    },
+    "MMTqzaVrxyw": {
+      "id": "MMTqzaVrxyw",
+      "title": "Who Will Win This Fight ? 🌀⚔️Action Cartoon for Kids (Full Episode) | NINJAGO: Dragons Rising | LEGO",
+      "channelTitle": "LEGO",
+      "thumbnailUrl": "https://i.ytimg.com/vi/MMTqzaVrxyw/mqdefault.jpg",
+      "durationSeconds": 1320,
+      "embeddable": true,
+      "addedAt": "2026-12-26T13:24:02.055Z",
+      "alias": "S2 E14 · Who Will Win This Fight ?"
+    },
+    "I4YeZ4uzqUM": {
+      "id": "I4YeZ4uzqUM",
+      "title": "Secrets are Revealed... ⚡️ | Full episode | LEGO Ninjago: Dragons Rising",
+      "channelTitle": "LEGO",
+      "thumbnailUrl": "https://i.ytimg.com/vi/I4YeZ4uzqUM/mqdefault.jpg",
+      "durationSeconds": 1320,
+      "embeddable": true,
+      "addedAt": "2026-12-26T13:24:02.055Z",
+      "alias": "S2 E15 · Secrets are Revealed..."
+    },
+    "M4-I2gr_ReU": {
+      "id": "M4-I2gr_ReU",
+      "title": "Truth And Lies 🤫⚔️ | Season 2, Episode 16 | Full Episode | LEGO Ninjago®: Dragons Rising",
+      "channelTitle": "LEGO",
+      "thumbnailUrl": "https://i.ytimg.com/vi/M4-I2gr_ReU/mqdefault.jpg",
+      "durationSeconds": 1320,
+      "embeddable": true,
+      "addedAt": "2026-12-26T13:24:02.055Z",
+      "alias": "S2 E16 · Truth And Lies"
+    },
+    "qwgNSpnbHzM": {
+      "id": "qwgNSpnbHzM",
+      "title": "Is Jay Going to Lose? ⚔️😱 Action Cartoon for Kids (Full Episode) | NINJAGO: Dragons Rising | LEGO",
+      "channelTitle": "LEGO",
+      "thumbnailUrl": "https://i.ytimg.com/vi/qwgNSpnbHzM/mqdefault.jpg",
+      "durationSeconds": 1320,
+      "embeddable": true,
+      "addedAt": "2026-12-26T13:24:02.055Z",
+      "alias": "S2 E17 · Is Jay Going to Lose?"
+    },
+    "o_EOP7URby8": {
+      "id": "o_EOP7URby8",
+      "title": "Clues And Suspects 👀🥷 | Season 2, Episode 18 | Full Episode | LEGO Ninjago®: Dragons Rising",
+      "channelTitle": "LEGO",
+      "thumbnailUrl": "https://i.ytimg.com/vi/o_EOP7URby8/mqdefault.jpg",
+      "durationSeconds": 1320,
+      "embeddable": true,
+      "addedAt": "2026-12-26T13:24:02.055Z",
+      "alias": "S2 E18 · Clues And Suspects"
+    },
+    "lmQOzjeMB2A": {
+      "id": "lmQOzjeMB2A",
+      "title": "Finally...The Truth! 👁⚡️ | Season 2, Episode 19 | Full episode | LEGO Ninjago: Dragons Rising",
+      "channelTitle": "LEGO",
+      "thumbnailUrl": "https://i.ytimg.com/vi/lmQOzjeMB2A/mqdefault.jpg",
+      "durationSeconds": 1320,
+      "embeddable": true,
+      "addedAt": "2026-12-26T13:24:02.055Z",
+      "alias": "S2 E19 · Finally...The Truth!"
+    },
+    "G9PisLmxZQQ": {
+      "id": "G9PisLmxZQQ",
+      "title": "Elements of Betrayal 🦹‍♂️ | Full episode | LEGO Ninjago: Dragons Rising",
+      "channelTitle": "LEGO",
+      "thumbnailUrl": "https://i.ytimg.com/vi/G9PisLmxZQQ/mqdefault.jpg",
+      "durationSeconds": 1320,
+      "embeddable": true,
+      "addedAt": "2026-12-26T13:24:02.055Z",
+      "alias": "S2 E20 · Elements of Betrayal"
+    },
+    "no6_j6Qd2Jw": {
+      "id": "no6_j6Qd2Jw",
+      "title": "The Missing 👀 | Season 3, Episode 1 | Full Episode | LEGO Ninjago®: Dragons Rising",
+      "channelTitle": "LEGO",
+      "thumbnailUrl": "https://i.ytimg.com/vi/no6_j6Qd2Jw/mqdefault.jpg",
+      "durationSeconds": 1320,
+      "embeddable": true,
+      "addedAt": "2026-12-26T13:24:02.055Z",
+      "alias": "S3 E1 · The Missing"
+    },
+    "XhsXEObaQQk": {
+      "id": "XhsXEObaQQk",
+      "title": "The Ultimate Object | Season 3, Episode 2 | Full Episode | LEGO Ninjago®: Dragons Rising",
+      "channelTitle": "LEGO",
+      "thumbnailUrl": "https://i.ytimg.com/vi/XhsXEObaQQk/mqdefault.jpg",
+      "durationSeconds": 1320,
+      "embeddable": true,
+      "addedAt": "2026-12-26T13:24:02.055Z",
+      "alias": "S3 E2 · The Ultimate Object"
+    },
+    "F1eOEvRIqTs": {
+      "id": "F1eOEvRIqTs",
+      "title": "The Great Zane Robbery ⚔️❄️ | Season 3, Episode 4 | Full Episode | LEGO Ninjago®: Dragons Rising",
+      "channelTitle": "LEGO",
+      "thumbnailUrl": "https://i.ytimg.com/vi/F1eOEvRIqTs/mqdefault.jpg",
+      "durationSeconds": 1320,
+      "embeddable": true,
+      "addedAt": "2026-12-26T13:24:02.055Z",
+      "alias": "S3 E4 · The Great Zane Robbery"
+    },
+    "Y_kwzJbWo-Y": {
+      "id": "Y_kwzJbWo-Y",
+      "title": "I Alone Can Save Them! ⚔️ | Season 3, Episode 5 | Full Episode | LEGO Ninjago®: Dragons Rising",
+      "channelTitle": "LEGO",
+      "thumbnailUrl": "https://i.ytimg.com/vi/Y_kwzJbWo-Y/mqdefault.jpg",
+      "durationSeconds": 1320,
+      "embeddable": true,
+      "addedAt": "2026-12-26T13:24:02.055Z",
+      "alias": "S3 E5 · I Alone Can Save Them!"
+    },
+    "z_8V38A2p3Y": {
+      "id": "z_8V38A2p3Y",
+      "title": "Draconic Majesty 🐉👑 | Season 3, Episode 7 | Full Episode | LEGO Ninjago®: Dragons Rising",
+      "channelTitle": "LEGO",
+      "thumbnailUrl": "https://i.ytimg.com/vi/z_8V38A2p3Y/mqdefault.jpg",
+      "durationSeconds": 1320,
+      "embeddable": true,
+      "addedAt": "2026-12-26T13:24:02.055Z",
+      "alias": "S3 E7 · Draconic Majesty"
+    },
+    "mVWOOZ8a4Ss": {
+      "id": "mVWOOZ8a4Ss",
+      "title": "Thunderfang Unleashed! ⛓️‍💥🐉 | Season 3, Episode 10 | Full Episode | LEGO Ninjago: Dragons Rising",
+      "channelTitle": "LEGO",
+      "thumbnailUrl": "https://i.ytimg.com/vi/mVWOOZ8a4Ss/mqdefault.jpg",
+      "durationSeconds": 1320,
+      "embeddable": true,
+      "addedAt": "2026-12-26T13:24:02.055Z",
+      "alias": "S3 E10 · Thunderfang Unleashed!"
+    },
+    "csjo-Vq8eQU": {
+      "id": "csjo-Vq8eQU",
+      "title": "Why Are There SO MANY Lees?! 😱 | Season 3, Episode 13 | Full Episode | LEGO Ninjago: Dragons Rising",
+      "channelTitle": "LEGO",
+      "thumbnailUrl": "https://i.ytimg.com/vi/csjo-Vq8eQU/mqdefault.jpg",
+      "durationSeconds": 1320,
+      "embeddable": true,
+      "addedAt": "2026-12-26T13:24:02.055Z",
+      "alias": "S3 E13 · Why Are There SO MANY Lees?!"
     }
   },
   "videoOrder": [
@@ -64314,7 +64689,36 @@
     "bgG_3YtlG28",
     "vudDYMMadLE",
     "edAhVTPprT0",
-    "heUwffZf9Vs"
+    "heUwffZf9Vs",
+    "UQWtjr4IKI8",
+    "NfAsw0Hc47g",
+    "OwyrgJTvT64",
+    "NkPurwGQV1w",
+    "S0PA7VPv8uY",
+    "GXw_RNZzRoY",
+    "pSh1OyT9J6U",
+    "Z0yR08aEGM0",
+    "G0vi-UKK-8E",
+    "128l2peM5Cc",
+    "usHWmk6sJ6U",
+    "oLJYvxP210w",
+    "lovbVzj3-Es",
+    "FJZ8fuCqB98",
+    "xGAI6jmCV48",
+    "MMTqzaVrxyw",
+    "I4YeZ4uzqUM",
+    "M4-I2gr_ReU",
+    "qwgNSpnbHzM",
+    "o_EOP7URby8",
+    "lmQOzjeMB2A",
+    "G9PisLmxZQQ",
+    "no6_j6Qd2Jw",
+    "XhsXEObaQQk",
+    "F1eOEvRIqTs",
+    "Y_kwzJbWo-Y",
+    "z_8V38A2p3Y",
+    "mVWOOZ8a4Ss",
+    "csjo-Vq8eQU"
   ],
   "blacklist": [],
   "settings": {}
