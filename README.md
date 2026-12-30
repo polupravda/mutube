@@ -10,9 +10,10 @@ YouTube.
 - **Kid mode** (default): a big, tappable grid of collections → videos → a
   locked-down player with only Back / Previous / Next.
 
-The site's front page ([`index.html`](index.html)) is a **kids' home page**: big
-colorful tiles linking to Mutube and the other kids' apps (Khan Academy, Atomic
-Playground, Neuro Playground, Math Demos), each opening in a new tab. The Mutube
+The site's front page ([`index.html`](index.html)) is a **kids' home page**: small
+colorful tiles that wrap (2 per row on phones, up to ~5 on wide screens, so more
+can be added) linking to Mutube, Tune Maker and the other kids' apps (Khan
+Academy, Atomic Playground, Neuro Playground, Math Demos), each opening in a new tab. The Mutube
 app itself lives at **`/app/`** ([`app/index.html`](app/index.html)). To add or
 change a tile, edit `index.html`; tile art is in [`src/hub/thumbs/`](src/hub/thumbs/).
 
@@ -178,11 +179,47 @@ your device's kiosk feature:
   switches to any video other than the one picked (e.g. a suggestion click),
   mutube stops it and returns to the list.
 
+## Tune Maker (prototype)
+
+A music maker at **`/tunes/`** ([`tunes/index.html`](tunes/index.html)), with a
+tile on the home page. It lives here only for now: all its code is in
+[`src/tunes/`](src/tunes/) and imports nothing from Mutube, so it can move to
+its own app later. To remove it, delete that folder, `tunes/`, the `tunes` entry
+in `vite.config.ts` and the tile in `index.html`.
+
+- A falling-notes "punchboard" over a piano keyboard: time runs upward, and a
+  note touches the keyboard when it starts. Blue = left hand, red = right hand.
+- **Punch** a note by tapping the roll; drag up while punching to make it long.
+  Drag a note to move it, drag its top/bottom edge to stretch it. Double-click,
+  right-click or Delete removes it. Undo/redo with ⌘Z / ⇧⌘Z.
+- **Controls are icons** (child-friendly, each with a tooltip): ⏮ start, big green
+  ▶ play / stop, red ● record; 🐢 — speed slider — 🐇 and a metronome toggle; a
+  blue (left) and red (right) hand pick the colour of new notes; ♩ ♪ ♬ set the
+  grid (1, ½, ¼ beat); magnifiers zoom; small/big piano shrink or grow the
+  keyboard (it shakes if notes wouldn't fit); undo, redo, bin (selected note),
+  broom (clear the whole board, undoable); then save to my
+  folder, my tunes (folder) and new tune. The tune's name is written on the board
+  (bottom left) and can be edited there.
+- **Record** (●): the roll runs, with an optional metronome, and whatever you play
+  on the keyboard (mouse, touch, or computer keys `A W S E D F T G Y H U J K O L P ;`
+  from middle C) is punched in, snapped to the grid.
+- **Play** (Space) plays the tune with a small built-in Web Audio synth (no samples).
+- Scroll through time with the mouse wheel, or drag the bar-number ruler on the left.
+- **Presets** (⭐ in the folder): *Twinkle Twinkle*, Gershwin's *Rhapsody in Blue*
+  (the opening) and Rimsky-Korsakov's *Flight of the Bumblebee*, short simplified
+  arrangements of public-domain works in [`src/tunes/presets.ts`](src/tunes/presets.ts).
+  Changing a preset and saving keeps a copy in the folder; only public-domain
+  music goes in here.
+- **Save** keeps tunes in this browser's local storage (the current draft is kept
+  automatically too); the folder shows them with a tiny picture of each tune, and
+  its ⇪ / ⇩ buttons export or import `.tune.json` files.
+
 ## Project layout
 
 ```
 index.html                  # kids' home page (app tiles)
 app/index.html              # the Mutube app page
+tunes/index.html            # Tune Maker prototype page (code in src/tunes/)
 src/
   hub/                      # home page styles + tile thumbnails (SVG)
   api/youtube.ts            # parse video IDs, fetch metadata, format durations

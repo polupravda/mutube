@@ -34,13 +34,14 @@ body {
 }
 
 /*
- * Tiles: 1 / 2 / 3 per row. On tablets and up the page width is also capped by
- * the window height so every tile fits on screen without scrolling (a tile is
- * ~0.625 × its width tall plus ~84px of label). The last row is centered.
+ * Tiles: small fixed-size cards that wrap, so adding more apps just adds
+ * columns or rows: 2 per row on phones, up to ~5 on wide screens. The last row
+ * is centered.
  */
+.hub { max-width: 1440px; }
 .apps {
-  --cols: 1;
-  --gap: 24px;
+  --gap: 18px;
+  --tile: min(250px, calc((100% - var(--gap)) / 2));
   list-style: none;
   margin: 0;
   padding: 0;
@@ -50,21 +51,10 @@ body {
   gap: var(--gap);
 }
 .apps > li {
-  flex: 0 0 calc((100% - (var(--cols) - 1) * var(--gap)) / var(--cols));
+  flex: 0 0 var(--tile);
 }
-@media (min-width: 600px) {
-  .apps { --cols: 2; }
-  .hub {
-    max-width: max(560px, calc(106.7vh - 388px));
-    max-width: max(560px, calc(106.7dvh - 388px));
-  }
-}
-@media (min-width: 900px) {
-  .apps { --cols: 3; }
-  .hub {
-    max-width: min(1600px, max(720px, calc(240vh - 660px)));
-    max-width: min(1600px, max(720px, calc(240dvh - 660px)));
-  }
+@media (max-width: 420px) {
+  .apps { --gap: 12px; }
 }
 
 .app {
@@ -73,12 +63,12 @@ body {
   display: flex;
   flex-direction: column;
   height: 100%;
-  border-radius: 28px;
+  border-radius: 20px;
   overflow: hidden;
   text-decoration: none;
   color: #fff;
   background: linear-gradient(135deg, var(--c1), var(--c2));
-  box-shadow: 0 8px 0 rgba(31, 42, 82, 0.14), 0 14px 30px rgba(31, 42, 82, 0.16);
+  box-shadow: 0 6px 0 rgba(31, 42, 82, 0.14), 0 10px 22px rgba(31, 42, 82, 0.16);
   transition: transform 0.15s ease, box-shadow 0.15s ease;
 }
 .app:hover {
@@ -105,15 +95,15 @@ body {
   display: flex;
   flex-direction: column;
   gap: 2px;
-  padding: 14px 22px 18px;
+  padding: 10px 14px 12px;
 }
 .name {
-  font-size: clamp(1.35rem, 2.6vw, 1.75rem);
+  font-size: clamp(1rem, 2.4vw, 1.25rem);
   font-weight: 800;
   line-height: 1.15;
 }
 .tag {
-  font-size: 1.05rem;
+  font-size: clamp(0.8rem, 1.8vw, 0.9rem);
   font-weight: 600;
   opacity: 0.9;
 }
@@ -123,6 +113,7 @@ body {
 .app--atomic { --c1: #2a1f86; --c2: #8a1fa8; }
 .app--neuro  { --c1: #ef3f8c; --c2: #fb8a3c; }
 .app--math   { --c1: #ea7a0c; --c2: #d9480f; }
+.app--tunes  { --c1: #2b2b33; --c2: #c8413f; }
 
 @media (prefers-reduced-motion: reduce) {
   .app, .app:hover, .app:active { transition: none; transform: none; }

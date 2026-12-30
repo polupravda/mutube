@@ -586,6 +586,43 @@ from `www.youtube.com/embed`.
 
 ---
 
+## 18. Tune Maker prototype (music maker at /tunes/)
+
+**Goal:** let kids compose tunes on a falling-notes "punchboard" over a piano
+keyboard, set note lengths by stretching the punch holes, save and replay them.
+Hosted in Mutube for now as a third page; to be moved to its own app later.
+
+**Decisions:**
+- **Self-contained folder.** Everything is in [`src/tunes/`](../src/tunes/) and
+  imports nothing from Mutube (own CSS, storage keys `tunemaker-*`), so phasing it
+  out is: copy the folder out, delete `tunes/`, the `tunes` input in
+  `vite.config.ts` and the home tile.
+- **Time runs upward, pitch matches the keyboard.** Note columns use the same
+  geometry as the keys (black keys narrower, between whites), in percentages, so
+  the roll lines up with the keyboard at any width without measuring.
+- **One moving layer.** Notes are placed in song space (`bottom = start × px per
+  beat`) inside a layer that is only translated by the current time, so playback
+  changes one transform per frame; the notes list is memoised.
+- **Audio clock drives everything.** Playback uses a 25 ms look-ahead scheduler
+  on the Web Audio clock; the on-screen time is derived from it, so sound and
+  picture stay in step. Stopping fades and disconnects one per-playback gain node.
+- **Synth, not samples.** A triangle + two sine partials with a piano-like decay:
+  nothing to download, works offline.
+- **Editing is paused while playing** (except recording), so the scheduler never
+  plays stale notes. Recorded notes are skipped by the scheduler (they were heard live).
+- **Storage:** tunes in localStorage, the draft autosaved; Export/Import as JSON.
+
+**Presets** ([`src/tunes/presets.ts`](../src/tunes/presets.ts)) are written as
+note-name arrays (`'Eb5'`, `'Bb3+D4'`), not binary MIDI, so they are easy to read
+and correct. Only public-domain works (e.g. Gershwin's *Rhapsody in Blue*, 1924;
+Rimsky-Korsakov's *Flight of the Bumblebee*, 1900), in our own simplified
+arrangements; recent copyrighted pieces (e.g. *Rush E*, 2021) are left out.
+
+**Accepted trade-offs:** small notes are hard to grab on phones; no cloud sync;
+the synth is a simple approximation of a piano.
+
+---
+
 ## Conventions for this doc
 
 - One section per feature/decision; newest at the bottom.

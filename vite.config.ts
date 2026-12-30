@@ -90,8 +90,8 @@ function copyLibrary(fileName = 'mutube-library.json'): PluginOption {
 }
 
 // Use a relative base so the built app also works on GitHub Pages / static hosts.
-// Two pages: index.html is the kids' home page (app tiles), app/index.html is
-// the Mutube video app itself.
+// Three pages: index.html is the kids' home page (app tiles), app/index.html is
+// the Mutube video app itself, tunes/index.html the Tune Maker prototype.
 export default defineConfig({
   base: './',
   plugins: [react(), localDataFile(), copyLibrary()],
@@ -100,6 +100,8 @@ export default defineConfig({
       input: {
         home: path.resolve(process.cwd(), 'index.html'),
         app: path.resolve(process.cwd(), 'app/index.html'),
+        // Prototype: Tune Maker (src/tunes/), to move to its own app later.
+        tunes: path.resolve(process.cwd(), 'tunes/index.html'),
       },
     },
   },
