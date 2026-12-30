@@ -10,9 +10,9 @@ YouTube.
 - **Kid mode** (default): a big, tappable grid of collections → videos → a
   locked-down player with only Back / Previous / Next.
 
-The site's front page ([`index.html`](index.html)) is a **kids' home page**: small
-colorful tiles that wrap (2 per row on phones, up to ~5 on wide screens, so more
-can be added) linking to Mutube, Tune Maker and the other kids' apps (Khan
+The site's front page ([`index.html`](index.html)) is a **kids' home page**: a 3 × 3
+grid of colorful tiles (three per row at every size, scaled so three rows fit on
+screen; empty spots are left for future apps) linking to Mutube, Tune Maker and the other kids' apps (Khan
 Academy, Atomic Playground, Neuro Playground, Math Demos), each opening in a new tab. The Mutube
 app itself lives at **`/app/`** ([`app/index.html`](app/index.html)). To add or
 change a tile, edit `index.html`; tile art is in [`src/hub/thumbs/`](src/hub/thumbs/).

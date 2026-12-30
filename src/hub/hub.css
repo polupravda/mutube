@@ -34,27 +34,48 @@ body {
 }
 
 /*
- * Tiles: small fixed-size cards that wrap, so adding more apps just adds
- * columns or rows: 2 per row on phones, up to ~5 on wide screens. The last row
- * is centered.
+ * Tiles: a 3 × 3 grid. Three per row at every width, sized so three rows fit
+ * on screen without scrolling (a tile is 0.625 × its width tall plus ~64px of
+ * label). The last row is centered. A 10th app starts a fourth row.
  */
 .hub { max-width: 1440px; }
 .apps {
   --gap: 18px;
-  --tile: min(250px, calc((100% - var(--gap)) / 2));
+  --label: 64px;
+  --tile: min(
+    320px,
+    (min(100vw, 1440px) - 32px - 2 * var(--gap)) / 3,
+    ((100vh - 156px) / 3 - var(--label)) * 1.6
+  );
   list-style: none;
-  margin: 0;
+  margin: 0 auto;
   padding: 0;
+  max-width: calc(3 * var(--tile) + 2 * var(--gap));
   display: flex;
   flex-wrap: wrap;
   justify-content: center;
   gap: var(--gap);
 }
+@supports (height: 100dvh) {
+  .apps {
+    --tile: min(
+      320px,
+      (min(100vw, 1440px) - 32px - 2 * var(--gap)) / 3,
+      ((100dvh - 156px) / 3 - var(--label)) * 1.6
+    );
+  }
+}
 .apps > li {
   flex: 0 0 var(--tile);
+  min-width: 0;
 }
-@media (max-width: 420px) {
-  .apps { --gap: 12px; }
+/* Phones: narrow tiles, so smaller labels and no tagline. */
+@media (max-width: 560px) {
+  .apps { --gap: 10px; --label: 40px; }
+  .app { border-radius: 14px; }
+  .label { padding: 6px 8px 8px; }
+  .name { font-size: 0.85rem; }
+  .tag { display: none; }
 }
 
 .app {
